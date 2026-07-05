@@ -28,20 +28,20 @@ function get_sets()
 -------------------------------------------------- Fast Cast ---------------------------------------------------
 ----------------------------------------------------------------------------------------------------------------
 	
-	sets.fc.base = { --2+14+4+2+1+9+5+4+10+3+8+8=74 with Sakpata's sword
+	sets.fc.base = { --2+14+5+1+9+8+4+10+3+8+6=70
     ammo="Sapience Orb", --2
     head={ name="Carmine Mask +1", augments={'Accuracy+20','Mag. Acc.+12','"Fast Cast"+4',}}, --14
-	neck="Orunmila's Torque", --4
-	left_ear="Loquac. Earring", --2
+	neck="Orunmila's Torque", --5
+	left_ear="Alabaster Earring", --
     right_ear="Etiolation Earring", --1
-    body="Adamantite Armor",
+    body="Sworn Platemail", --9
     hands="Sworn Gauntlets", --8
 	left_ring="Kishar Ring", --4
     right_ring="Lebeche Ring",
 	back={ name="Fi Follet Cape +1", augments={'Path: A',}}, --10
 	waist="Witful Belt", --3
     legs="Sworn Brais", --8
-    feet="Carmine Greaves +1", --8
+    feet="Sworn Sabatons", --8
 	}
 	
 	sets.fc.cure = set_combine(sets.fc.base, {

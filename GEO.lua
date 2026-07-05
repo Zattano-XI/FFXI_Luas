@@ -525,7 +525,7 @@ function init_gear_sets()
     sets.idle = {
         main="Bolelabunga",
         sub="Genmei Shield",
-        head="Volte Beret",
+        head="Null Masuqe",
         body="Azimuth Coat +3", 
         --hands="Bagua Mitaines +3",
         hands="Agwu's Gages",
@@ -667,7 +667,7 @@ function init_gear_sets()
 	main="Idris",
     sub="Genmei Shield",
     ammo="Dunna",
-    head="Volte Beret",
+    head="Null Masuqe",
 	ear1="Alabaster Earring",
 	ear2=empty,
     body="Adamantite Armor",

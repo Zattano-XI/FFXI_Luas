@@ -392,13 +392,13 @@ function init_gear_sets()
 		body="Erilaz Surcoat +3",  --13%
 		hands="Sworn Gauntlets",   --5%
 		legs="Sworn Brais",        --8%
-		feet="Carmine Greaves +1", --8%
+		feet="Sworn Sabatons", --8%
 		neck="Orunnmila's Torque", --5%
 		waist="Carrier's sash",   
 		Right_ear="Etiolation Earring", --1%
 		Left_ear="Alabaster Earring", --enchanter?
 		left_ring="Kishar Ring", --4%
-		right_ring="Murky Ring", --rahab?
+		right_ring="Murky Ring", 
 		back={name="Ogma's cape", augments={'HP+60','Eva.+20 /Mag. Eva.+20','"Fast Cast"+10','Spell interruption rate down-10%',}} --10%
 			
 		-----------   Total FC=70 + Capped DT  ----------------------------
@@ -408,21 +408,14 @@ function init_gear_sets()
 		ammo="Staunch Tathlum +1",
         head="Rune. Bandeau +3",
 		neck="Loricate Torque +1",
-		ear1="Alabaster Earring",
-		ear2="Etiolation Earring",
-        body="Sworn Platemail",
-		left_ring="Moonlight Ring",
-		right_ring="Moonlight Ring",
-        --back={ name="Ogma's cape", augments={'HP+60','Eva.+20 /Mag. Eva.+20','"Fast Cast"+10','Phys. dmg. taken-10%',}},
-		back={name="Ogma's cape", augments={'HP+60','Eva.+20 /Mag. Eva.+20','"Fast Cast"+10','Spell interruption rate down-10%',}},
+		left_ring={name="Moonlight Ring", bag="wardrobe2"}, --5 DT
+		right_ring={name="Moonlight Ring", bag="wardrobe5"}, --5 DT		
 		waist="Plat. Mog. Belt",
-		legs="Sworn Brais",
-		feet="Erilaz Greaves +3"
 		})
 
     sets.precast.FC['Enhancing Magic'] = set_combine(sets.precast.FC, {
 		waist="Siegel Sash",
-		legs="Futhark Trousers +3"
+		legs="Futhark Trousers +3",
 	})
 
     sets.precast.FC.Cure = set_combine(sets.precast.FC, {--[[ammo="Impatiens",]] --[[right_ear="Mendi. Earring"]]})
@@ -919,6 +912,22 @@ function init_gear_sets()
 		legs="Eri. Leg Guards +3",
 		feet="Turms Leggings +1",
 	})
+	
+    sets.engaged.DTHP = set_combine(sets.engaged, {
+		head="Sworn Crown",
+		--neck="Futhark Torque +2", is this necessary?
+		left_ear="Alabaster Earring",
+		body="Sworn Platemail",
+		hands="Sworn Gauntlets",
+		left_ring={name="Moonlight Ring", bag="wardrobe2"}, --5 DT
+		right_ring={name="Moonlight Ring", bag="wardrobe5"}, --5 DT
+		right_ring="Murky Ring",
+		--back={ name="Ogma's cape", augments={'HP+60','Eva.+20 /Mag. Eva.+20','Mag. Evasion+10','Enmity+10','Phys. dmg. taken-10%',}},--10PDT
+		back={ name="Ogma's cape", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Store TP"+10','Phys. dmg. taken-10%',}},
+		waist="Plat. Mog. Belt",
+		legs="Sworn Brais",
+		feet="Sworn Sabatons",
+	})	
     
 	sets.engaged.Nyame = set_combine(sets.engaged.DT, {
 		Body="Nyame Mail",
@@ -931,7 +940,8 @@ function init_gear_sets()
 		right_ring="Shadow Ring",
 	})
 	
-    sets.engaged.STP = set_combine(sets.engaged, {
+    sets.engaged.STP = set_
+	ne(sets.engaged, {
         --head="Aya. Zucchetto +2",
         body="Ashera Harness",
         --feet="Carmine Greaves +1",

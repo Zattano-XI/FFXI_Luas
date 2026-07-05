@@ -27,9 +27,9 @@ function get_sets()
 	ammo="Sapience Orb", --2%
 	head={name="Carmine Mask +1",priority=12}, --14%
 	body={name="Reverence Surcoat +4",priority=15}, --10%
-	hands="Sworn Gauntlets", --8%
+	hands="Sworn Gauntlets", --5%
 	left_ring="Kishar ring", --4%
-	back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','"Fast Cast"+10','Phys. dmg. taken-10%',},priority=13}, --'HP+20'
+	back={ name="Rudianos's Mantle", augments={'HP+60','Eva.+20 /Mag. Eva.+20','"Fast Cast"+10','Phys. dmg. taken-10%',},priority=13}, --10 'HP+20'
 	waist="Plat. Mog. Belt",
 	legs={name="Sworn Brais",priority=11}, --8%
 	feet={name="Chevalier's Sabatons +3",priority=14} --13%

@@ -52,7 +52,7 @@ function get_sets()
 	back="Perimede Cape", --4 qm
 	waist="Witful Belt", --3 fc/qm
 	legs={name="Sworn Brais",priority=15}, --8
-	feet="Carmine Greaves +1" --8
+	feet="Sworn Sabatons" --6
 	}
 	
 	sets.fc.cure = set_combine(sets.fc.base, {
@@ -263,6 +263,12 @@ function get_sets()
 	feet="Lethargy Houseaux +3"
 	})
 	
+	sets.midcast['Diaga'] = set_combine(sets.midcast.dia, {
+	ammo="Per. Lucky Egg",
+	body="Volte Jupon",
+	waist="Chaac Belt",
+	})
+	
 	sets.midcast['Enhancing Magic'] = set_combine(sets.midcast.conservemp, {
 	main="Pukulatmuj +1",
 	sub="Ammurapi Shield",
@@ -456,36 +462,36 @@ function get_sets()
 	feet="Nyame Sollerets",
 	}
 	
-	sets.TP['EnSpell'] = {
+	sets.TP['EnSpell'] = { --Enspell+52%-66% pending distance w/74% TA
 	range="Ullr",
-	head="Bunzi's Hat",
+	head="Bunzi's Hat", --Sworn Crown 8%
 	neck="Null Loop",
 	ear1="Sherida Earring",
 	ear2="Lethargy Earring +2",
-	body="Sworn Platemail",
-	hands="Aya. Manopolas +2",
+	body="Sworn Platemail", --10%
+	hands="Aya. Manopolas +2", --17%
 	left_ring={name="Chirich Ring +1", bag="wardrobe2"},
 	right_ring="Ilabrat Ring",
 	back={ name="Sucellos's Cape", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Dual Wield"+10','Phys. dmg. taken-10%',}},
-	waist="Orpheus's Sash",
-	legs={name="Sworn Brais",priority=15},
-	feet="Nyame Sollerets"
+	waist="Orpheus's Sash", --15%
+	legs="Sworn Brais",
+	feet="Sworn Sabatons", --7%
 	}
 	
 	sets.TP['Limbus'] = {
-	range="Ullr",
+	ammo="Aurgelmir Orb +1",
 	head="Bunzi's Hat",
 	neck="Null Loop",
 	ear1="Alabaster Earring",
-	ear2="Lethargy Earring +2",
+	ear2="Telos Earring",
 	body="Sworn Platemail",
 	hands="Sworn Gauntlets",
 	left_ring={name="Chirich Ring +1", bag="wardrobe2"},
 	right_ring={name="Chirich Ring +1", bag="wardrobe5"},
 	back={ name="Sucellos's Cape", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Dual Wield"+10','Phys. dmg. taken-10%',}},
 	waist="Plat. Mog. Belt",
-	legs={name="Sworn Brais",priority=15},
-	feet="Nyame Sollerets"
+	legs="Sworn Brais",
+	feet="Sworn Sabatons"
 	}
 	
 sets.TP.zerodamage = set_combine(sets.TP['EnSpell'], {
@@ -614,7 +620,7 @@ sets.TP.zerodamage = set_combine(sets.TP['EnSpell'], {
 	back="Solemnity Cape",
 	waist="Shinjutsu-no-obi +1",
 	legs="Carmine Cuisses +1",
-	feet="Nyame Sollerets"
+	feet="Sworn Sabatons"
 	}
 	
 	sets.idle['Flans'] = sets.TP['EnSpell']

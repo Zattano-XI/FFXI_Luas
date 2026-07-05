@@ -1,3 +1,10 @@
+res = require 'resources'
+require('vectors')
+
+include('SendCommands.lua')
+
+
+
 function get_sets()
 	sets.fc = {}
 	sets.precast = {}
@@ -71,3 +78,10 @@ function get_sets()
 --Woodworking = Carpenter's Gloves, Carpenter's Apron/Smock, Carpenter's Belt, Carpenter's Ring, Carver's Torque - The Boyahda Tree
 
 end
+
+function set_style(sheet)
+	send_command('@input ;wait 3.0;input /lockstyle off '..sheet)
+end
+
+--Use the Lockstyle Number--
+set_style(200)

@@ -27,23 +27,23 @@ function get_sets()
 		--feet="Sakpata's Leggings"
 	--}
 	
-	 sets.fc.base = { --68
-    ammo="Sapience Orb",
-    head="Carmine Mask +1",
+	 sets.fc.base = { --63
+    ammo="Sapience Orb", --2
+    head="Carmine Mask +1", --14
     left_ear="Alabaster Earring",
-    right_ear="Etiolation Earring",
-    neck="Orunmila's Torque",
+    right_ear="Malignance Earring",  --1
+    neck="Orunmila's Torque", --5
 	--neck={ name="Abyssal Beads +1", augments={'Path: A',}},
-	body="Sacro Breastplate",
+	body="Sacro Breastplate", --10
 	--body={ name="Fall. Cuirass +3", augments={'Enhances "Blood Weapon" effect',}},
-    hands="Sworn Gauntlets",
-    left_ring="Kishar Ring",
+    hands="Sworn Gauntlets", --9
+    left_ring="Kishar Ring", --4
     right_ring="Rahab Ring",
     back={ name="Ankou's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Dbl.Atk."+10','Damage taken-5%',}},
-	legs="Sworn Brais",
+	legs="Sworn Brais", --8
 	--legs="Fall. Flanchard +3",
     --feet={ name="Odyssean Greaves", augments={'"Fast Cast"+5','"Mag.Atk.Bns."+15',}},
-	feet="Carmine Greaves +1",
+	feet="Sworn Sabatons", --6
 	}
 	
 	sets.ja['Last Resort'] = {

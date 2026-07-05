@@ -224,15 +224,15 @@ function init_gear_sets()
         main="C. Palug Hammer", --7
         --sub="Chanter's Shield", --3
         ammo="Impatiens", --2
-        head="Ebers Cap +3", --6 volte beret
-        body="Inyanga Jubbah +2", --14
-        --hands="Gende. Gages +1", --7
+        head="Ebers Cap +3", --13
+        body="Sworn Platemail", --9
+		hands="Sworn Gauntlets", --5
         legs="Sworn Brais", --8 DT
-        feet="Regal Pumps +1", --6 
+        feet="Sworn Sabatons", --6 
         neck="Clr. Torque +2", --10
         ear1="Alabaster Earring", --5DT
-        ear2="Malignance Earring", --2
-        left_ring="Lebeche Ring", --4
+        ear2="Malignance Earring", --4
+        left_ring="Lebeche Ring", --2 QM
         right_ring="Kishar Ring", --4
         back={ name="Alaunus's Cape", augments={'MND+20','Mag. Acc+20 /Mag. Dmg.+20','MND+10','"Fast Cast"+10','Phys. dmg. taken-10%',}}, --10DT
         waist="Embla Sash", --5 Witful belt
@@ -243,13 +243,8 @@ function init_gear_sets()
         })
 
     sets.precast.FC.Cure = set_combine(sets.precast.FC, {
-        ammo="Impatiens", --(2)
         head="Piety Cap +4", --15
-        feet="Vanya Clogs", --7 --sworn Brais
 		ear1="Mendi. earring",
-		ear2="Malignance earring",
-        left_ring="Lebeche Ring", 
-        right_ring="Kishar Ring", --4
         back={ name="Alaunus's Cape", augments={'MND+20','Mag. Acc+20 /Mag. Dmg.+20','MND+10','"Fast Cast"+10','Phys. dmg. taken-10%',}}, --(4) Perimede
         waist="Shinjutsu-no-Obi +1",
         })
@@ -312,14 +307,16 @@ function init_gear_sets()
     sets.midcast.FC = sets.precast.FC
 
     sets.midcast.ConserveMP = {
-        main="Septoptic +1",
-        --sub="Thuellaic Ecu +1",
+        main="Septoptic", --7-11
+        --sub="Thuellaic Ecu +1", --4
+		ammo="Pemphredo Tathlum",
         head="Vanya Hood",
         body="Vedic Coat",
-        --hands="Shrieker's Cuffs",
+        hands="Fanatic Gloves",
         legs="Vanya Slops",
-        feet="Kaykaus Boots",
+        feet="Kaykaus Boots +1",
         ear1="Mendi. Earring",
+		ear2="Calamitous Earring",
         back="Solemnity Cape",
         waist="Shinjutsu-no-Obi +1",
         }

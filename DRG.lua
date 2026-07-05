@@ -1001,7 +1001,7 @@ function init_gear_sets()
 		--Sub="Utu Grip",
 		ammo="Coiste Bodhar",
 		--head="Hjarrandi Helm",
-		head="Nyame Helm",
+		head="Clemen. Somen",
 		--body="Hjarrandi Breastplate",
 		body="Gleti's Cuirass",--beats hjarrandi at 25
 		hands="Nyame Gauntlets",
@@ -1074,7 +1074,7 @@ function init_gear_sets()
 
     sets.engaged.PDT = set_combine(sets.engaged, {
 		--ammo="Coiste Bodhar",
-		head="Nyame Helm",
+		--head="Nyame Helm",
 		--head="Hjarrandi Helm",
 		--waist="Sailfi Belt +1",
 		--left_ear="Sherida Earring",
@@ -1112,7 +1112,7 @@ function init_gear_sets()
 	sets.engaged.Mid.PDT = set_combine(sets.engaged.Mid, {
 		--ammo="Coiste Bodhar",
 		--head="Hjarrandi Helm",
-		head="Nyame Helm",
+		--head="Nyame Helm",
 		--body="Sulevia's Plate. +2",
 		--body="Hjarrandi Breastplate",
 		--hands="Sulev. Gauntlets +2",
@@ -1129,7 +1129,7 @@ function init_gear_sets()
 	sets.engaged.Acc.PDT = set_combine(sets.engaged.Acc, {
 		--ammo="Coiste Bodhar",
 		--head="Hjarrandi Helm",
-		head="Nyame Helm",
+		--head="Nyame Helm",
 		--body="Sulevia's Plate. +2",
 		--body="Hjarrandi Breastplate",
 		body="Nyame Mail",

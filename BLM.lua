@@ -396,7 +396,7 @@ function get_sets()
 	main="Marin Staff +1",
 	sub="Enki Strap",
     ammo="Dunna",
-    head="Volte Beret",
+    head="Null Masuqe",
 	ear1="Alabaster Earring",
 	ear2=empty,
     body="Adamantite Armor",
