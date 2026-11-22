@@ -93,14 +93,14 @@ function get_sets()
 		neck="Mirage Stole +2",
 		left_ear="Eabani Earring",
 		right_ear="Hashi. Earring +2",	
-		body="Gleti's Cuirass", 
-		hands="Adhemar Wristbands +1",
+		body="Sworn Platemail", 
+		hands="Malignance Gloves",
 		left_ring={name="Chirich Ring +1", bag="wardrobe2"},
 		right_ring={name="Chirich Ring +1", bag="wardrobe5"},
 		back="Null Shawl",
 		waist="Reiki Yotai",
-		legs="Malignance Tights",
-		feet="Nyame Sollerets",
+		legs="Sworn Brais",
+		feet="Sworn Sabatons",
     }
 	
 	sets.TP['Learning'] = {
@@ -124,11 +124,8 @@ function get_sets()
 	
 	sets.TP['DT'] = set_combine(sets.TP['Hybrid'], { --49
 	head="Nyame Helm", --7
-	--body="Nyame Mail", --9
 	hands="Gleti's Gauntlets", --7
 	right_ring="Murky Ring", --10
-	legs="Carmine Cuisses +1",
-	feet="Nyame Sollerets" --7
 	})
 	
 	sets.nuke.index = {'Free','Macc',}
@@ -186,7 +183,7 @@ function get_sets()
 	body="Hashishin Mintan +3",
 	left_ring="Shadow Ring",
 	waist="Null Belt",
-	legs="Carmine Cuisses +1o",
+	legs="Carmine Cuisses +1",
 	})
 	
 	sets.midcast.enhancing = {}
@@ -210,18 +207,18 @@ function get_sets()
 	
 	sets.midcast.cure = { --Stack healing skill
 	ammo="Pemphredo Tathlum",
-	head="Nyame Helm",
+	head="Sworn Crown",
 	neck="Incanter's Torque",
 	left_ear="Beatific Earring",
 	right_ear="Meili Earring",
-	body="Nyame Mail",
+	body="Sworn Platemail",
 	hands="Telchine Gloves",
 	left_ring="Menelaus's Ring",
 	right_ring="Janniston Ring",
 	back="Solemnity Cape",
 	waist="Bishop's Sash",
 	legs="Carmine Cuisses +1",
-	feet="Nyame Sollerets"
+	feet="Sworn Sabatons"
 	}
 	
 	sets.midcast.magicacc = {
@@ -350,9 +347,9 @@ function get_sets()
 		ammo="Staunch Tathlum +1",
 		main="Sakpata's Sword",
 		head="Herculean Helm",
-		body="Herculean Vest",
+		body="Sworn Platemail",
 		hands="Herculean Gloves",
-		legs="Herculean Trousers",
+		legs="Sworn Brais",
 		feet="Herculean Boots",
 		neck="Null Loop",
 		ear1="Alabaster Earring",
@@ -491,7 +488,7 @@ function aftercast(spell)
 	if player.status == "Idle" then
 		equip(sets.idle[sets.idle.index[idle_ind]])
 		if player.mpp <= 25 then
-			equip({head="Rawhide Mask",body="Shamash Robe",left_ring={name="Stikini Ring +1", bag="wardrobe2"},right_ring={name="Stikini Ring +1", bag="wardrobe5"},waist="Fucho-no-Obi"})
+			equip({head="Null Masque",body="Shamash Robe",left_ring={name="Stikini Ring +1", bag="wardrobe2"},right_ring={name="Stikini Ring +1", bag="wardrobe5"},waist="Fucho-no-Obi"})
 		end
 	elseif player.status == "Engaged" then
 		equip(sets.TP[sets.TP.index[TP_ind]])

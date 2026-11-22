@@ -511,8 +511,8 @@ function init_gear_sets()
 		right_ear="Nukumi Earring +2",
 		left_ring="Ilabrat Ring",
 		right_ring="Moonlight Ring",
-		back={ name="Pastoralist's Mantle", augments={'STR+3 DEX+3','Accuracy+4','Pet: Accuracy+19 Pet: Rng. Acc.+19','Pet: Damage taken -3%',}},
-		
+		--back={ name="Pastoralist's Mantle", augments={'STR+3 DEX+3','Accuracy+4','Pet: Accuracy+19 Pet: Rng. Acc.+19','Pet: Damage taken -3%',}},
+		back="Null Shawl",
 		}
 			
 	sets.engaged.PetDT = {

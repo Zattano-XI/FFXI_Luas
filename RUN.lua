@@ -731,7 +731,7 @@ function init_gear_sets()
 
     sets.idle.Refresh = set_combine(sets.idle, {
         ammo="Homiliary",
-		head="Rawhide Mask",
+		head="Null Masque",
         body="Runeist Coat +3",
         hands="Regal Gauntlets",
         --legs="Rawhide Trousers",
@@ -940,8 +940,7 @@ function init_gear_sets()
 		right_ring="Shadow Ring",
 	})
 	
-    sets.engaged.STP = set_
-	ne(sets.engaged, {
+    sets.engaged.STP = set_combine(sets.engaged, {
         --head="Aya. Zucchetto +2",
         body="Ashera Harness",
         --feet="Carmine Greaves +1",

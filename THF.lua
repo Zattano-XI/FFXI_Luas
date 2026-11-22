@@ -132,7 +132,7 @@ function get_sets()
 	sets.idle = {left_ring="Warp Ring",feet="Pillager's Poulaines +4"}
 	
 	sets.refresh = set_combine(sets.idle, {
-	head="Rawhide Mask",
+	head="Null Masque",
 	left_ring="Stikini Ring +1",
 	})
 	
@@ -176,16 +176,14 @@ function get_sets()
 		}
 	
 	sets.ws["Shark Bite"] = set_combine(sets.ws.common, {
-	body="Plunderer's Vest +3",
 	right_ring="Ilabrat Ring",
 	waist="Grunfeld Rope",
 	legs="Pillager's Culottes +3",
-	feet="Nyame Sollerets"
 	})
 	
 	sets.ws["Evisceration"] = set_combine(sets.ws.common, { --50% DEX, crit rate/dmg
 	head="Skulker's Bonnet +3",
-	body="Plunderer's Vest +3",
+	body="Gleti's Cuirass",
 	right_ring="Ilabrat Ring",
 	hands="Adhemar Wristbands +1",
 	waist="Fotia Belt",
@@ -626,9 +624,9 @@ function aftercast(spell)
 			end
 		end
 	end
-	if check_facing() == true then
-		equip({body="Plunderer's Vest +3"})
-	end
+	--if check_facing() == true then
+	--	equip({body="Plunderer's Vest +3"})
+	--end
 end
 
 function status_change(new,old)
@@ -653,9 +651,9 @@ function status_change(new,old)
 				equip(ammo.melee)
 			end
 		end
-		if check_facing() == true then
-			equip({body="Plunderer's Vest +3"})
-		end
+		--if check_facing() == true then
+		--	equip({body="Plunderer's Vest +3"})
+		--end
 	elseif new == 'Idle' then
 		if (S{player.sub_job}:contains('BLM') or S{player.sub_job}:contains('DRK') or S{player.sub_job}:contains('RDM')) and player.mpp <= 50 then
 			equip(sets.refresh)

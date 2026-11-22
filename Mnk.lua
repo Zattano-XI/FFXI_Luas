@@ -43,7 +43,7 @@ function get_sets()
 	head="Ken. Jinpachi +1",
 	neck="Mnk. Nodowa +2",
 	left_ear="Sherida Earring",
-	right_ear="Bhikku Earring +2",
+	right_ear="Mache Earring +1",
 	body="Ken. Samue +1",
 	hands="Adhemar Wrist. +1", --augments={'DEX+12','AGI+12','Accuracy+20',}},
 	left_ring="Gere Ring",
@@ -62,14 +62,14 @@ function get_sets()
 	})
 
 	sets.TP['Hybrid'] = set_combine(sets.TP['Standard'], {
-	ammo="Crepuscular Pebble",
+	--ammo="Crepuscular Pebble",
 	head="Malignance Chapeau",  --kenda?
-	body="Malignance Tabard",
+	body="Mpaca's Doublet",
 	hands="Malignance Gloves",
-    --legs="Malignance Tights",
-	legs="Bhikku hose +3",	
+	--legs="Bhikku hose +3",
+	legs="Mpaca's Hose",
     feet="Malignance Boots",
-    left_ring="Murky Ring",
+    --left_ring="Murky Ring",
 	})
 	
 	sets.TP['Ngai'] = set_combine(sets.TP['Hybrid'], {
@@ -85,10 +85,8 @@ function get_sets()
 	hands="Mpaca's gloves", --8%
     legs="Mpaca's Hose", --9%
     feet="Mpaca's Boots", --6%
-	neck="Mnk. Nodowa +2",
     waist="Moonbow belt +1",
 	left_ear="Sherida Earring",
-	right_ear="Bhikku Earring +2",
     left_ring="Murky Ring",
 	right_ring="Niqmaddu Ring",
     --back={ name="Segomo's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Dbl.Atk."+10','Damage taken-5%',}},
@@ -102,7 +100,6 @@ function get_sets()
 	hands="Mpaca's gloves", --8%
     --legs="Bhikku hose +3", --9%
     feet="Mpaca's Boots", --6%
-	neck="Mnk. Nodowa +2",
     waist="Moonbow belt +1",
 	left_ear="Sherida Earring",
 	right_ear="Bhikku Earring +2",

@@ -257,7 +257,7 @@ function init_gear_sets()
     head="Flamma Zucchetto +2",
     --body="vishap mail +4",
 	body="Pteroslaver Mail +3",
-    hands="Vis. Fng. Gaunt. +3",
+	hands="Vishap Finger Gauntlets +4",
     --legs={ name="Valorous Hose", augments={'Accuracy+24 Attack+24','"Dbl.Atk."+5',}},
 	--legs="pteroslaver brais +4",
 	legs="ptero. brais +4",
@@ -433,12 +433,12 @@ function init_gear_sets()
 	-- Fast cast sets for spells
 	sets.precast.FC = {
 		ammo="Sapience Orb",
-		head="Carmine Mask",
+		head="Carmine Mask +1",
 		--body="Sulevia's Plate. +2",
 		body="Nyame Mail",
 		hands="Leyline Gloves",
 		legs="Limbo Trousers",
-		feet="Carmine Greaves",
+		feet="carmine greaves +1",
 		neck="Orunmila's Torque",
 		waist="Flume Belt +1",
 		left_ear="Ethereal Earring",
@@ -824,14 +824,15 @@ function init_gear_sets()
 	-- Idle sets
 	sets.idle = {
 		ammo="Staunch Tathlum +1",
-		--head="Hjarrandi Helm",
-		head="Gleti's Mask",
+		--head="Gleti's Mask",
+		head="Clemency Somen",
 		body="vishap mail +4",
 		--hands="Sulev. Gauntlets +2",
 		hands="Gleti's Gauntlets",
 		legs="Carmine Cuisses +1",
 		--legs="Gleti's Breeches",
-		feet="Gleti's Boots",
+		feet="Clemency Sune-ate",
+		--feet="Gleti's Boots",
 		neck="Dgn. Collar +2",
 		--waist="Flume Belt +1",
 		waist="Null Belt",
@@ -862,7 +863,7 @@ function init_gear_sets()
     })
 	
 	--sets.idle.Regain=set_combine(sets.idle, {
-	sets.idle.Regain=set_combine(sets.idle,{
+	sets.idle.Regain = set_combine(sets.idle,{
 		--ring1="Epaminondas's Ring",
 		head={ name="Valorous Mask", augments={'MND+10','Pet: "Dbl.Atk."+3 Pet: Crit.hit rate +3','Weapon skill damage +9%','Accuracy+13 Attack+13','Mag. Acc.+6 "Mag.Atk.Bns."+6',}},
 		body="Gleti's Cuirass",
@@ -1008,7 +1009,7 @@ function init_gear_sets()
 		--legs="pteroslaver brais +4",--decent stats and wyvern survivability
 		--legs="ptero. brais +4",
 		legs="Gleti's Breeches",
-		feet="Nyame Sollerets",
+		feet="Clem. Sune-ate",
 		neck="Vim Torque +1",
 		waist={ name="Sailfi Belt +1", augments={'Path: A',}},
 		ear1="Alabaster Earring",
@@ -1045,8 +1046,8 @@ function init_gear_sets()
 		ammo="Voluspa Tathlum",
 		body="vishap mail +4",
         legs="Vishap Brais +4",
-		--hands="Vishap Finger Gauntlets +4",
-		hands="Nyame Gauntlets",
+		hands="Vishap Finger Gauntlets +4",
+		--hands="Nyame Gauntlets",
 		--hands="Flamma Manopolas +2",
 		--head="Vishap armet +4",
 		ear2="Telos Earring",
@@ -1095,7 +1096,7 @@ function init_gear_sets()
 		--changes for xevi only
 		--left_ring="Shadow Ring",
 		right_ear="Odnowa Earring +1",
-		feet="Nyame Sollerets",
+		feet="Clem. Sune-ate",
     })
 	
 	--not really required anymore

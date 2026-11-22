@@ -223,18 +223,18 @@ function init_gear_sets()
     --  /SCH --3
         main="C. Palug Hammer", --7
         --sub="Chanter's Shield", --3
-        ammo="Impatiens", --2
+        ammo="Impatiens", --2 QM
         head="Ebers Cap +3", --13
         body="Sworn Platemail", --9
 		hands="Sworn Gauntlets", --5
-        legs="Sworn Brais", --8 DT
+        legs="Sworn Brais", --8 FC/DT 
         feet="Sworn Sabatons", --6 
         neck="Clr. Torque +2", --10
         ear1="Alabaster Earring", --5DT
         ear2="Malignance Earring", --4
-        left_ring="Lebeche Ring", --2 QM
-        right_ring="Kishar Ring", --4
-        back={ name="Alaunus's Cape", augments={'MND+20','Mag. Acc+20 /Mag. Dmg.+20','MND+10','"Fast Cast"+10','Phys. dmg. taken-10%',}}, --10DT
+        left_ring="Kishar Ring", --4
+		right_ring="Murky Ring", --2 QM
+        back={ name="Alaunus's Cape", augments={'MND+20','Eva.+20 /Mag. Eva.+20','MND+10','"Fast Cast"+10','Spell interruption rate down-10%',}}, --10--10DT
         waist="Embla Sash", --5 Witful belt
         }
 
@@ -245,7 +245,6 @@ function init_gear_sets()
     sets.precast.FC.Cure = set_combine(sets.precast.FC, {
         head="Piety Cap +4", --15
 		ear1="Mendi. earring",
-        back={ name="Alaunus's Cape", augments={'MND+20','Mag. Acc+20 /Mag. Dmg.+20','MND+10','"Fast Cast"+10','Phys. dmg. taken-10%',}}, --(4) Perimede
         waist="Shinjutsu-no-Obi +1",
         })
 
@@ -337,7 +336,7 @@ function init_gear_sets()
         ear2="Ebers Earring +1",
         left_ring="Lebeche Ring", --3/(-5)
         right_ring="Murky Ring",
-        back={ name="Alaunus's Cape", augments={'MND+20','Mag. Acc+20 /Mag. Dmg.+20','MND+10','"Fast Cast"+10','Phys. dmg. taken-10%',}}, --10
+        back={ name="Alaunus's Cape", augments={'MND+20','Eva.+20 /Mag. Eva.+20','MND+10','"Fast Cast"+10','Spell interruption rate down-10%',}}, --10
         waist="Shinjutsu-no-Obi +1",
       }
 
@@ -349,7 +348,7 @@ function init_gear_sets()
 	sets.midcast.CureSolace.SIRD = set_combine(sets.midcast.CureSolace.DT, { 
 		ammo="Staunch Tathlum +1", --11
 		head="Ebers Cap +3",
-		hands={ name="Chironic Gloves", augments={'Spell interruption rate down -10%','INT+7','"Mag.Atk.Bns."+8',}}, --30
+		hands={ name="Chironic Gloves", augments={'Spell interruption rate down -10%',}}, --30
 		ring1="Defending Ring",
 		ring2="Murky Ring", --3
 		feet="Theo. Duckbills +4", --29
@@ -373,8 +372,7 @@ function init_gear_sets()
 	sets.midcast.CureNormal.SIRD = set_combine(sets.midcast.CureSolace, {
 		ammo="Staunch Tathlum +1", --11
 		head="Ebers Cap +3",
-		hands={ name="Chironic Gloves", augments={'Spell interruption rate down -10%','INT+7','"Mag.Atk.Bns."+8',}}, --30
-		feet="Theo. Duckbills +4", --29
+	hands={ name="Chironic Gloves", augments={'Spell interruption rate down -10%',}}, --30		feet="Theo. Duckbills +4", --29
 		waist="Rumination Sash", --10
 		Right_ring="Murky Ring", --3
 		left_ring="Defending Ring", 
@@ -391,7 +389,7 @@ function init_gear_sets()
 	sets.midcast.CureWeather.SIRD = set_combine(sets.midcast.CureWeather, {
         ammo="Staunch Tathlum +1", --11
 		head="Ebers Cap +3",
-		hands={ name="Chironic Gloves", augments={'Spell interruption rate down -10%','INT+7','"Mag.Atk.Bns."+8',}}, --30
+		hands={ name="Chironic Gloves", augments={'Spell interruption rate down -10%',}}, --30
 		feet="Theo. Duckbills +4", --29
 		waist="Rumination Sash", --10
 		left_ear="Glorious Earring", --5
@@ -411,11 +409,11 @@ function init_gear_sets()
 	sets.midcast.CuragaNormal.SIRD = set_combine(sets.midcast.CuragaNormal, {
         ammo="Staunch Tathlum +1", --11
 		head="Ebers Cap +3",
-		hands={ name="Chironic Gloves", augments={'Spell interruption rate down -10%','INT+7','"Mag.Atk.Bns."+8',}}, --30
+		hands={ name="Chironic Gloves", augments={'Spell interruption rate down -10%',}}, --30
 		feet="Theo. Duckbills +4", --29
 		waist="Rumination Sash", --10
-		left_ring="Murky Ring", --3
-		right_ring="Defending Ring", 
+		left_ring="Defending Ring", 
+		right_ring="Murky Ring", --3
 		back={ name="Alaunus's Cape", augments={'MND+20','Eva.+20 /Mag. Eva.+20','MND+10','"Fast Cast"+10','Spell interruption rate down-10%',}}, --10
 		})
 	--94+10 SIRD from merits
@@ -432,13 +430,13 @@ function init_gear_sets()
         back="Twilight Cape",
         waist="Hachirin-no-Obi",
 		legs="Ebers Pantaloons +3",
-		feet="Piety Duckbills +3" --Kaykuas +1
+		feet="Piety Duckbills +4" --Kaykuas +1
         }
 
 	sets.midcast.CuragaWeather.SIRD = set_combine(sets.midcast.CuragaWeather,  { 
 		ammo="Staunch Tathlum +1", --11
 		head="Ebers Cap +3",
-		hands={ name="Chironic Gloves", augments={'Spell interruption rate down -10%','INT+7','"Mag.Atk.Bns."+8',}}, --30
+		hands={ name="Chironic Gloves", augments={'Spell interruption rate down -10%',}}, --30
 		feet="Theo. Duckbills +4", --29
 		waist="Rumination Sash", --10
 		left_ring="Murky Ring", --3
@@ -458,12 +456,12 @@ function init_gear_sets()
         hands="Fanatic Gloves",
         legs="Nyame Flanchard",
         feet="Medium's Sabots",
-        neck="Orunmila's Torque",
+        neck="Clr. Torque +2",
 		ear1="Etiolation Earring",
         ear2="Ebers Earring +1",
         left_ring="Kishar Ring",
         right_ring={name="Stikini Ring +1", bag="wardrobe5"},
-        back={ name="Alaunus's Cape", augments={'MND+20','Mag. Acc+20 /Mag. Dmg.+20','MND+10','"Fast Cast"+10','Phys. dmg. taken-10%',}},
+        back={ name="Alaunus's Cape", augments={'MND+20','Eva.+20 /Mag. Eva.+20','MND+10','"Fast Cast"+10','Spell interruption rate down-10%',}}, --10
         waist="Embla Sash",
         }
 
@@ -472,7 +470,7 @@ function init_gear_sets()
         sub="Chanter's Shield",
         body="Ebers Bliaut +3",
         hands="Fanatic Gloves", --15
-        legs="Th. Pant. +3", --21
+        legs="Theo. Pant. +4", --21
         feet="Vanya Clogs", --5
         --feet="Gende. Galosh. +1", --10
         neck="Debilis Medallion", --15
@@ -480,7 +478,7 @@ function init_gear_sets()
         ear2="Ebers Earring +1",
         left_ring="Haoma's Ring", --15
         right_ring="Menelaus's Ring", --20
-        back={ name="Alaunus's Cape", augments={'MND+20','Mag. Acc+20 /Mag. Dmg.+20','MND+10','"Fast Cast"+10','Phys. dmg. taken-10%',}}, --25
+        back={ name="Alaunus's Cape", augments={'MND+20','Eva.+20 /Mag. Eva.+20','MND+10','"Fast Cast"+10','Spell interruption rate down-10%',}}, --10 --25
         waist="Bishop's Sash",
         })
 
@@ -490,19 +488,19 @@ function init_gear_sets()
     sets.midcast['Enhancing Magic'] = {
         main="Gada",
         sub="Ammurapi Shield",
-        head="Befouled Crown",
-        body="Telchine Chasuble",
-        hands="Dynasty Mitts",
-        legs="Telchine Braconi",
-        feet="Theo. Duckbills +4",
-        neck="Incanter's Torque",
-        ear1="Mimir Earring",
-        ear2="Andoaa Earring",
-        left_ring={name="Stikini Ring +1", bag="wardrobe2"},
-        right_ring={name="Stikini Ring +1", bag="wardrobe5"},
-        back="Fi Follet Cape +1",
-        waist="Olympus Sash",
-        }
+        head="Befouled Crown", --16EM
+        body="Telchine Chasuble", --12EM
+        hands="Dynasty Mitts", --18EM
+        legs="Telchine Braconi", 
+        feet="Theo. Duckbills +4", --22EM
+        neck="Incanter's Torque", --10EM
+        ear1="Mimir Earring", --10EM
+        ear2="Andoaa Earring", --5EM
+        left_ring={name="Stikini Ring +1", bag="wardrobe2"}, --8EM
+        right_ring={name="Stikini Ring +1", bag="wardrobe5"}, --8EM
+        back="Fi Follet Cape +1", --9EM
+        waist="Olympus Sash", --5EM
+        } --123Enhancing skill
 
     sets.midcast.EnhancingDuration = {
         main="Gada",
@@ -528,7 +526,7 @@ function init_gear_sets()
 
     sets.midcast.RegenDuration = set_combine(sets.midcast.EnhancingDuration, {
         hands="Ebers Mitts +3",
-        legs="Th. Pant. +3", --
+        legs="Theo. Pant. +4", --
         feet="Theo. Duckbills +4",
         })
 
@@ -564,7 +562,7 @@ function init_gear_sets()
         head="Ebers Cap +3",
         body="Ebers Bliaut +3",
         hands="Ebers Mitts +3",
-        legs="Piety Pantaln. +3",
+        legs="Piety Panta. +4",
         feet="Ebers Duckbills +3",
         })
 	
@@ -659,17 +657,18 @@ function init_gear_sets()
         main="Yagrush",
         sub="Ammurapi Shield",
         ammo="Pemphredo Tathlum",
-        body="Cohort Cloak +1",
+		head="Befouled Crown",
+		neck="Null Loop",
+        body="Theo. Bliaut +4",
         hands="Regal Cuffs",
         legs="Chironic Hose",
         feet="Theo. Duckbills +4",
-        neck="Erra Pendant",
         ear1="Malignance Earring",
         ear2="Vor Earring",
         left_ring="Kishar Ring",
         right_ring={name="Stikini Ring +1", bag="wardrobe5"},
         back="Aurist's Cape +1",
-        waist="Luminary Sash",
+        waist="Obstinate Sash",
         }
 
     sets.midcast.IntEnfeebles = set_combine(sets.midcast.MndEnfeebles, {
@@ -683,7 +682,7 @@ function init_gear_sets()
         sub="Ammurapi Shield",
         body="Crepuscular Cloak",
         hands="Raetic Bangles +1",
-        legs="Th. Pant. +3",
+        legs="Theo. Pant. +4",
         feet="Theo. Duckbills +4",
         left_ring="Freke Ring",
         right_ring="Archon Ring",
@@ -705,7 +704,7 @@ function init_gear_sets()
         main="Daybreak",
         sub="Genmei Shield", --10pdt
         ammo="Homiliary",
-        head="Inyanga Tiara +2",
+        head="Null Masque",
 		neck="Sibyl Scarf",
         ear1="Etiolation Earring",
         ear2="Ebers Earring +1", --4
@@ -721,7 +720,7 @@ function init_gear_sets()
 		
     sets.idle.DT = set_combine(sets.idle, {
         --ammo="Staunch Tathlum +1", --3/3
-        head="Bunzi's Hat", --7/7
+        --head="Bunzi's Hat", --7/7
         --neck="Loricate Torque +1", --6/6
         --ear1="Alabaster Earring", --3/5	
 		feet="Ebers Duckbills +3", --11/11
@@ -744,7 +743,7 @@ function init_gear_sets()
         ear2="Sanare Earring",
         left_ring="Purity Ring",
         right_ring={name="Stikini Ring +1", bag="wardrobe5"},
-        back={ name="Alaunus's Cape", augments={'MND+20','Mag. Acc+20 /Mag. Dmg.+20','MND+10','"Fast Cast"+10','Phys. dmg. taken-10%',}},
+        back={ name="Alaunus's Cape", augments={'MND+20','Eva.+20 /Mag. Eva.+20','MND+10','"Fast Cast"+10','Spell interruption rate down-10%',}}, --10
         waist="Carrier's Sash",
         })
 
@@ -779,10 +778,10 @@ function init_gear_sets()
         main="Yagrush",
         sub="Genmei Shield",
         head="Bunzi's Hat",
-        body="Nyame Mail",
+        body="Sworn Platemail",
         hands="Bunzi's Gloves",
-        legs="Nyame Flanchard",
-        feet="Nyame Sollerets",
+        legs="Sworn Brais",
+        feet="Sworn Sabatons",
         neck="Null Loop",
         left_ear="Alabaster Earring",
 		right_ear="Telos Earring",
@@ -811,7 +810,7 @@ function init_gear_sets()
 
     sets.engaged.DW.Acc = set_combine(sets.engaged.DW, {
         --sub="Sindri",
-        hands="Gazu Bracelet +1",
+        hands="Gazu Bracelets +1",
         })
 
 	sets.kclub = {main="Maxentius", Sub="Kraken Club",}
@@ -842,6 +841,7 @@ function init_gear_sets()
 	ammo="Staunch Tathlum +1",
 	head="Chironic Hat",
 	body="Chironic Doublet",
+	hands={ name="Chironic Gloves", augments={'Phalanx +5'}},
 	hands="Chironic Gloves", --augments={'Phys. dmg. taken -2%','Pet: "Store TP"+7','Phalanx +5','Mag. Acc.+20 "Mag.Atk.Bns."+20',}},
 	legs="Chironic Hose",
 	feet="Chironic Slippers",

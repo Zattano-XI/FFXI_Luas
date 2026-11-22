@@ -52,7 +52,7 @@ end
 
 -- Setup vars that are user-dependent.  Can override this function in a sidecar file.
 function user_setup()
-    state.OffenseMode:options('None', 'Normal')
+    state.OffenseMode:options('None', 'Normal', 'Dagger')
     state.CastingMode:options('Normal', 'Resistant', 'Enmity')
     state.IdleMode:options('Normal', 'DT', 'Refresh', 'Aminon')
 
@@ -643,6 +643,42 @@ function init_gear_sets()
 	back={ name="Intarabus's Cape", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Dual Wield"+10','Phys. dmg. taken-10%',}},
 	}
 
+	 sets.engaged.Dagger = {
+	--main="Tauret",
+	--main={ name="Aeneas", augments={'Path: A',}},
+	main="Mpu Gandring",
+    --sub="Mercurial Kris",
+    sub="Fusetto +2",
+	--sub={ name="Gleti's Knife", augments={'Path: A',}},
+	--sub="Carnwenhan",
+	--sub="Genmei Shield",
+    range={ name="Linos", augments={'Accuracy+17','"Dbl.Atk."+3','Quadruple Attack +3',}},
+    head={ name="Bunzi's Hat", augments={'Path: A',}},
+    body="Ashera Harness",
+    hands={ name="Bunzi's Gloves", augments={'Path: A',}},
+	legs={ name="Nyame Flanchard", augments={'Path: B',}},
+    --legs={ name="Zoar Subligar +1", augments={'Path: A',}},
+    feet={ name="Nyame Sollerets", augments={'Path: B',}},
+	--feet="Volte Spats",
+    --neck="Warder's Charm +1",
+	neck={ name="Bard's Charm +2", augments={'Path: A',}},
+    --waist="Reiki Yotai",
+	waist={ name="Sailfi Belt +1", augments={'Path: A',}},
+	--left_ear="Digni. Earring",
+	left_ear="Crep. Earring",
+	--left_ear="Dedition Earring",
+	--left_ear="Suppanomimi",
+    --right_ear="Eabani Earring",
+	right_ear="Telos Earring",
+	--right_ear="Brutal Earring",
+    left_ring={name="Chirich Ring +1", bag="wardrobe2"},
+    right_ring={name="Chirich Ring +1", bag="wardrobe5"},
+	--left_ring={name="Moonlight Ring", bag="wardrobe8"},
+    --right_ring={name="Moonlight Ring", bag="wardrobe7"},
+	--right_ring="Shadow Ring",
+    --back={ name="Intarabus's Cape", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Store TP"+10','Phys. dmg. taken-10%',}},
+	back={ name="Intarabus's Cape", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Dual Wield"+10','Phys. dmg. taken-10%',}},
+	}
 	sets.dmg = {}
 	sets.sub = {}
 

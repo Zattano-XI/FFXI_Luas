@@ -102,7 +102,7 @@ function job_setup()
 function user_setup()
     state.OffenseMode:options('None', 'Normal')
     state.CastingMode:options('Normal', 'Resistant')
-    state.IdleMode:options('Normal', 'PDT')
+    state.IdleMode:options('PDT','Normal')
 
     gear.perp_staff = {name=""}
     
@@ -121,18 +121,45 @@ function init_gear_sets()
     sets.precast.JA['Astral Flow'] = {head="Glyphic Horn +3"}
     
     sets.precast.JA['Elemental Siphon'] = {
-	main="Chatoyant Staff",sub="Vox Grip",ammo="Esper Stone +1",
-	head="Baayami Hat +1",neck="Incanter's Torque",ear1="C. Palug Earring",ear2="Lodurr Earring",
-	body="Beck. Doublet +1",hands="Baayami Cuffs +1",left_ring="Evoker's Ring",right_ring={name="Stikini Ring +1",bag="Wardrobe 2"},
-	back="Conveyance Cape",waist="Kobo Obi",legs="Baayami Slops +1",feet="Beck. Pigaches +1"}
+	main="Chatoyant Staff",
+	sub="Vox Grip",
+	ammo="Esper Stone +1",
+	head="Baayami Hat +1",
+	neck="Incanter's Torque",
+	ear1="C. Palug Earring",
+	ear2="Lodurr Earring",
+	body="Beck. Doublet +1",
+	hands="Baayami Cuffs +1",
+	--left_ring="Evoker's Ring",
+	left_ring={name="Stikini Ring +1",bag="Wardrobe2"},
+	right_ring={name="Stikini Ring +1",bag="Wardrobe5"},
+	back="Conveyance Cape",
+	waist="Kobo Obi",
+	legs="Baayami Slops +1",
+	feet="Beck. Pigaches +1",
+	}
 
     sets.precast.JA['Mana Cede'] = {hands="Beck. Bracers +1"}
 
     -- Pact delay reduction gear
-    sets.precast.BloodPactWard = {main="Espiritus",sub="Vox Grip",ammo="Epitaph",
-	head="Beckoner's Horn +1",neck="Incanter's Torque",ear1="C. Palug Earring",ear2="Lodurr Earring",
-	body="Baayami Robe",hands="Baayami Cuffs +1",left_ring="Evoker's Ring",right_ring={name="Stikini Ring +1",bag="Wardrobe 2"},
-    back="Conveyance Cape",waist="Kobo Obi",legs="Baayami Slops +1",feet="Baayami Sabots +1"}
+    sets.precast.BloodPactWard = {
+	main="Espiritus",
+	sub="Vox Grip",
+	ammo="Epitaph",
+	head="Beckoner's Horn +1",
+	neck="Incanter's Torque",
+	ear1="C. Palug Earring",
+	ear2="Lodurr Earring",
+	body="Baayami Robe",
+	hands="Baayami Cuffs +1",
+	--left_ring="Evoker's Ring",
+	left_ring={name="Stikini Ring +1",bag="Wardrobe2"},
+	right_ring={name="Stikini Ring +1",bag="Wardrobe5"},
+    back="Conveyance Cape",
+	waist="Kobo Obi",
+	legs="Baayami Slops +1",
+	feet="Baayami Sabots +1"
+	}
 
     sets.precast.BloodPactRage = sets.precast.BloodPactWard
 
@@ -159,10 +186,21 @@ function init_gear_sets()
     -- Specific weaponskill sets.  Uses the base set if an appropriate WSMod version isn't found.
     sets.precast.WS['Myrkr'] = {}
 	
-	sets.precast.WS['Garland of Bliss'] = {ammo="Pemphredo Tathlum",
-	head="Nyame Helm",neck="Baetyl Pendant",ear1="Friomisi Earring",ear2="Malignance Earring",
-	body="Nyame Mail",hands="Nyame Gauntlets",left_ring="Metamor. Ring +1",right_ring="Freke Ring",
-	back={ name="Campestres's Cape", augments={'MND+20','Mag. Acc+20 /Mag. Dmg.+20','MND+10','Weapon skill damage +10%','Phys. dmg. taken-10%',}},waist=gear.ElementalObi,legs="Nyame Flanchard",feet="Nyame Sollerets"}
+	sets.precast.WS['Garland of Bliss'] = {
+	ammo="Pemphredo Tathlum",
+	head="Nyame Helm",
+	neck="Baetyl Pendant",
+	ear1="Friomisi Earring",
+	ear2="Malignance Earring",
+	body="Nyame Mail",
+	hands="Nyame Gauntlets",
+	left_ring="Metamor. Ring +1",
+	right_ring="Freke Ring",
+	back={ name="Campestres's Cape", augments={'MND+20','Mag. Acc+20 /Mag. Dmg.+20','MND+10','Weapon skill damage +10%','Phys. dmg. taken-10%',}},
+	waist=gear.ElementalObi,
+	legs="Nyame Flanchard",
+	feet="Nyame Sollerets",
+	}
 
     
     --------------------------------------
@@ -181,8 +219,9 @@ function init_gear_sets()
 	ear2="Beck. Earring +1",
 	body="Baayami Robe",
 	hands="Baayami Cuffs +1",
-	left_ring="Evoker's Ring",
-	right_ring={name="Stikini Ring +1",bag="Wardrobe 2"},
+	--left_ring="Evoker's Ring",
+	left_ring={name="Stikini Ring +1",bag="Wardrobe2"},
+	right_ring={name="Stikini Ring +1",bag="Wardrobe5"},
 	back="Campestres's Cape",
 	--back="Conveyance Cape",
 	waist="Kobo Obi",
@@ -214,10 +253,23 @@ function init_gear_sets()
 
     -- Avatar pact sets.  All pacts are Ability type.
     
-    sets.midcast.Pet.BloodPactWard = {main="Espiritus",sub="Vox Grip",ammo="Epitaph",
-	head="Baayami Hat +1",neck="Incanter's Torque",ear1="C. Palug Earring",ear2="Lodurr Earring",
-	body="Baayami Robe",hands="Baayami Cuffs +1",left_ring="Evoker's Ring",right_ring={name="Stikini Ring +1",bag="Wardrobe 2"},
-	back="Conveyance Cape",waist="Kobo Obi",legs="Baayami Slops +1",feet="Baaya. Sabots +1"}
+    sets.midcast.Pet.BloodPactWard = {
+	main="Espiritus",
+	sub="Vox Grip",
+	ammo="Epitaph",
+	head="Baayami Hat +1",
+	neck="Incanter's Torque",
+	ear1="C. Palug Earring",
+	ear2="Lodurr Earring",
+	body="Baayami Robe",
+	hands="Baayami Cuffs +1",
+	--left_ring="Evoker's Ring",
+	left_ring={name="Stikini Ring +1",bag="Wardrobe2"},
+	right_ring={name="Stikini Ring +1",bag="Wardrobe5"},
+	back="Conveyance Cape",
+	waist="Kobo Obi",
+	legs="Baayami Slops +1",
+	feet="Baaya. Sabots +1"}
 
     sets.midcast.Pet.DebuffBloodPactWard = {}
     
@@ -237,10 +289,22 @@ function init_gear_sets()
 
     sets.midcast.Pet.PhysicalBloodPactRage.Acc = {}
 
-    sets.midcast.Pet.MagicalBloodPactRage = {main={ name="Grioavolr", augments={'Blood Pact Dmg.+5','Pet: INT+14','Pet: Mag. Acc.+30','Pet: "Mag.Atk.Bns."+25',}},sub="Elan Strap +1",ammo="Epitaph",
-	head="Glyphic Horn +3",neck="Adad Amulet",ear1="Gelos Earring",ear2="Lugalbanda Earring",
-	body="Apo. Dalmatica +1",hands={ name="Merlinic Dastanas", augments={'Pet: Mag. Acc.+18','Blood Pact Dmg.+10','Pet: INT+3',}},left_ring="Speaker's Ring",right_ring="Varar Ring +1",
-	back={ name="Campestres's Cape", augments={'Pet: M.Acc.+20 Pet: M.Dmg.+20','Eva.+20 /Mag. Eva.+20','Pet: "Regen"+10','Pet: Damage taken -5%',}},waist="Regal Belt",legs={ name="Apogee Slacks +1", augments={'MP+80','Pet: "Mag.Atk.Bns."+35','Blood Pact Dmg.+8',}},feet="Apogee Pumps +1"}
+    sets.midcast.Pet.MagicalBloodPactRage = {
+	main={ name="Grioavolr", augments={'Blood Pact Dmg.+5','Pet: INT+14','Pet: Mag. Acc.+30','Pet: "Mag.Atk.Bns."+25',}},
+	sub="Elan Strap +1",
+	ammo="Epitaph",
+	head="Glyphic Horn +3",
+	neck="Adad Amulet",
+	ear1="Gelos Earring",
+	ear2="Lugalbanda Earring",
+	body="Apo. Dalmatica +1",hands={ name="Merlinic Dastanas", augments={'Pet: Mag. Acc.+18','Blood Pact Dmg.+10','Pet: INT+3',}},
+	left_ring="Speaker's Ring",
+	right_ring="Varar Ring +1",
+	back={ name="Campestres's Cape", augments={'Pet: M.Acc.+20 Pet: M.Dmg.+20','Eva.+20 /Mag. Eva.+20','Pet: "Regen"+10','Pet: Damage taken -5%',}},
+	waist="Regal Belt",
+	legs={ name="Apogee Slacks +1", augments={'MP+80','Pet: "Mag.Atk.Bns."+35','Blood Pact Dmg.+8',}},
+	feet="Apogee Pumps +1"
+	}
 
     sets.midcast.Pet.MagicalBloodPactRage.Acc = {}
 	
@@ -258,10 +322,23 @@ function init_gear_sets()
     
     sets.midcast.Pet.WhiteMagic = set_combine(sets.midcast.Pet["Wind's Blessing"])
     
-    sets.midcast.Pet['Elemental Magic'] = {main={ name="Grioavolr", augments={'Blood Pact Dmg.+5','Pet: INT+14','Pet: Mag. Acc.+30','Pet: "Mag.Atk.Bns."+25',}},sub=" ",ammo="Epitaph",
-	head="Glyphic Horn +3",neck="Adad Amulet",ear1="Gelos Earring",ear2="Lugalbanda Earring",
-	body="Apo. Dalmatica +1",hands={ name="Merlinic Dastanas", augments={'Pet: Mag. Acc.+18','Blood Pact Dmg.+10','Pet: INT+3',}},left_ring="Speaker's Ring",right_ring="Varar Ring +1",
-	back={ name="Campestres's Cape", augments={'Pet: M.Acc.+20 Pet: M.Dmg.+20','Eva.+20 /Mag. Eva.+20','Pet: "Regen"+10','Pet: Damage taken -5%',}},waist="Regal Belt",legs="Glyphic Spats +3",feet="Apogee Pumps +1"}
+    sets.midcast.Pet['Elemental Magic'] = {
+	main={ name="Grioavolr", augments={'Blood Pact Dmg.+5','Pet: INT+14','Pet: Mag. Acc.+30','Pet: "Mag.Atk.Bns."+25',}},
+	sub="Khonsu",
+	ammo="Epitaph",
+	head="Glyphic Horn +3",
+	neck="Adad Amulet",
+	ear1="Gelos Earring",
+	ear2="Lugalbanda Earring",
+	body="Apo. Dalmatica +1",
+	hands={ name="Merlinic Dastanas", augments={'Pet: Mag. Acc.+18','Blood Pact Dmg.+10','Pet: INT+3',}},
+	eft_ring="Speaker's Ring",
+	right_ring="Varar Ring +1",
+	back={ name="Campestres's Cape", augments={'Pet: M.Acc.+20 Pet: M.Dmg.+20','Eva.+20 /Mag. Eva.+20','Pet: "Regen"+10','Pet: Damage taken -5%',}},
+	waist="Regal Belt",
+	legs="Glyphic Spats +3",
+	feet="Apogee Pumps +1",
+	}
     
 
     --------------------------------------
@@ -272,10 +349,22 @@ function init_gear_sets()
     sets.resting = {}
     
     -- Idle sets
-    sets.idle = {main="Nirvana",sub="Khonsu",ammo="Epitaph",
-	head="Beckoner's Horn +1",neck="Loricate Torque +1",ear1="C. Palug Earring",ear2="Tuisto Earring",
-	body="Shomonjijoe +1",hands="Asteria Mitts +1",left_ring={name="Stikini Ring +1",bag="Wardrobe2"},right_ring={name="Stikini Ring +1",bag="Wardrobe5"},
-	back={ name="Campestres's Cape", augments={'Pet: Acc.+20 Pet: R.Acc.+20 Pet: Atk.+20 Pet: R.Atk.+20','Eva.+20 /Mag. Eva.+20','Pet: Attack+10 Pet: Rng.Atk.+10','Pet: "Regen"+10','Pet: Damage taken -5%',}},waist="Fucho-no-Obi",legs="Assid. Pants +1",feet="Crier's Gaiters"}
+    sets.idle = {main="Nirvana",
+	sub="Khonsu",
+	ammo="Epitaph",
+	head="Beckoner's Horn +1",
+	neck="Loricate Torque +1",
+	ear1="C. Palug Earring",
+	ear2="Tuisto Earring",
+	body="Shomonjijoe +1",
+	hands="Asteria Mitts +1",
+	left_ring={name="Stikini Ring +1",bag="Wardrobe2"},
+	right_ring={name="Stikini Ring +1",bag="Wardrobe5"},
+	back={ name="Campestres's Cape", augments={'Pet: Acc.+20 Pet: R.Acc.+20 Pet: Atk.+20 Pet: R.Atk.+20','Eva.+20 /Mag. Eva.+20','Pet: Attack+10 Pet: Rng.Atk.+10','Pet: "Regen"+10','Pet: Damage taken -5%',}},
+	waist="Fucho-no-Obi",
+	legs="Assid. Pants +1",
+	feet="Crier's Gaiters"
+	}
 
     sets.idle.PDT = {}
     
@@ -288,8 +377,9 @@ function init_gear_sets()
 	ear2="Tuisto Earring",
 	body="Shomonjijoe +1",
 	hands="Asteria Mitts +1",
-	left_ring="Evoker's Ring",
-	right_ring="Stikini Ring +1",
+	--left_ring="Evoker's Ring",
+	left_ring={name="Stikini Ring +1", bag="wardrobe2"},
+	right_ring={name="Stikini Ring +1", bag="wardrobe5"},
 	back={ name="Campestres's Cape", augments={'Pet: Acc.+20 Pet: R.Acc.+20 Pet: Atk.+20 Pet: R.Atk.+20','Eva.+20 /Mag. Eva.+20','Pet: Attack+10 Pet: Rng.Atk.+10','Pet: "Regen"+10','Pet: Damage taken -5%',}},
 	waist="Fucho-no-Obi",
 	legs="Inyanga Shalwar +2",
@@ -298,9 +388,19 @@ function init_gear_sets()
 
     sets.idle.PDT.Avatar = {}
 
-    sets.idle.Spirit = {main="Gridarvor",sub="Vox Grip",ammo="Epitaph",
-	head="Beckoner's Horn +1",neck="Loricate Torque +1",ear1="C. Palug Earring",ear2="Tuisto Earring",
-	body="Shomonjijoe +1",hands="Asteria Mitts +1",left_ring="Evoker's Ring",right_ring={name="Stikini Ring +1",bag="Wardrobe 2"},
+    sets.idle.Spirit = {
+	main="Gridarvor",
+	sub="Vox Grip",
+	ammo="Epitaph",
+	head="Beckoner's Horn +1",
+	neck="Loricate Torque +1",
+	ear1="C. Palug Earring",
+	ear2="Tuisto Earring",
+	body="Shomonjijoe +1",
+	hands="Asteria Mitts +1",
+	--left_ring="Evoker's Ring",
+	left_ring={name="Stikini Ring +1", bag="wardrobe2"},
+	right_ring={name="Stikini Ring +1", bag="wardrobe5"},
 	back={ name="Campestres's Cape", augments={'Pet: Acc.+20 Pet: R.Acc.+20 Pet: Atk.+20 Pet: R.Atk.+20','Eva.+20 /Mag. Eva.+20','Pet: Attack+10 Pet: Rng.Atk.+10','Pet: "Regen"+10','Pet: Damage taken -5%',}},
 	waist="Fucho-no-Obi",
 	legs="Inyanga Shalwar +2",
@@ -317,8 +417,9 @@ function init_gear_sets()
 	ear2="Lodurr Earring",
 	body="Beck. Doublet +1",
 	hands="Baayami Cuffs +1",
-	left_ring="Evoker's Ring",
-	right_ring={name="Stikini Ring +1",bag="Wardrobe 2"},
+	--left_ring="Evoker's Ring",
+	left_ring={name="Stikini Ring +1", bag="wardrobe2"},
+	right_ring={name="Stikini Ring +1", bag="wardrobe5"},
 	back="Conveyance Cape",
 	waist="Lucidity Sash",
 	legs="Baayami Slops +1",
@@ -335,8 +436,9 @@ function init_gear_sets()
 	ear2="Lodurr Earring",
 	body="Beck. Doublet +1",
 	hands="Baayami Cuffs +1",
-	left_ring="Evoker's Ring",
-	right_ring={name="Stikini Ring +1",bag="Wardrobe 2"},
+	--left_ring="Evoker's Ring",
+	left_ring={name="Stikini Ring +1", bag="wardrobe2"},
+	right_ring={name="Stikini Ring +1", bag="wardrobe5"},
 	back={ name="Campestres's Cape", augments={'Pet: Acc.+20 Pet: R.Acc.+20 Pet: Atk.+20 Pet: R.Atk.+20','Eva.+20 /Mag. Eva.+20','Pet: Attack+10 Pet: Rng.Atk.+10','Pet: "Regen"+10','Pet: Damage taken -5%',}},
 	waist="Lucidity Sash",
 	legs="Beck. Spats +1",
@@ -383,18 +485,19 @@ function init_gear_sets()
     -- Normal melee group
     sets.engaged = {
 	ammo="Epitaph",
-	head="Blistering Sallet +1",
+	head="Bunzi's Hat",
 	neck="Shulmanu Collar",
-	ear1="Brutal Earring",
-	ear2="Crep. Earring",
-	body="Glyphic Doublet +3",
+	ear1="Crep. Earring",
+	ear2="Beck. Earring +1",
+	--body="Glyphic Doublet +3",
+	body="Nyame Mail",
 	hands="Bunzi's Gloves",
 	left_ring="C. Palug Ring",
 	right_ring={name="Chirich Ring +1", bag="wardrobe5"},
 	back={ name="Campestres's Cape", augments={'Pet: Acc.+20 Pet: R.Acc.+20 Pet: Atk.+20 Pet: R.Atk.+20','Accuracy+20 Attack+20','Pet: Haste+10','Phys. dmg. taken-10%',}},
 	waist="Windbuffet Belt +1",
 	legs="Nyame Flanchard",
-	feet="Battlecast Gaiters"
+	feet="Nyame Sollerets"
 	}
 	
 end

@@ -67,6 +67,18 @@ function get_sets()
 		waist="Boneworker's Belt",
 	}
 
+	sets.cooking = {
+		main="Debahocho +1",
+		sub="Chef's Escutcheon",
+		head="Chef's Hat",
+		neck="Culinarian's Torque",
+		body="Culinarian's Apron",
+		hands="Smithy's Mitts",
+		left_ring="Orvail ring",
+		right_ring="Confectioner's Ring",
+		waist="Culinarian's Belt",
+	}
+
 --available equipment
 --Alchemy = Caduceus, Alchemist's Apron/Smock, Alchemist's Belt, Alchemist's Ring, Alchemist's Torque - Ve'lugannon's Palace
 --Bonecraft = Protective Spectacles, Boneworker's Apron/Smock, Boneworker's Belt, Bonecrafter's Ring, Boneworker's Torque - Temple of Uggalepih

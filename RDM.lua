@@ -221,7 +221,7 @@ function get_sets()
 	waist="Obstinate Sash",
 	back={ name="Sucellos's Cape", augments={'MND+20','Mag. Acc+20 /Mag. Dmg.+20','Mag. Acc.+10','"Fast Cast"+10','Phys. dmg. taken-10%',}},
 	legs="Lethargy Fuseau +3",
-	feet="Vitiation Boots +3",
+	feet="Vitiation Boots +4",
 	})
 	
 	sets.midcast.enfeebleMND = set_combine(sets.midcast.Enfeebling, {
@@ -355,7 +355,7 @@ function get_sets()
 	back="Aurist's Cape +1",
 	waist="Acuity Belt +1",
 	legs="Chironic Hose",
-	feet="Vitiation Boots +3",
+	feet="Vitiation Boots +4",
 	}
 	
 	--Occult Acumen
@@ -382,13 +382,13 @@ function get_sets()
 	main="Sakpata's Sword",
 	head="Chironic Hat",
 	--head="Taeon Chapeau",
-	body="Chironic Doublet",
+	body="Sworn Platemail",
 	--body="Taeon Tabard",
 	--hands="Chironic Gloves", --augments={'Phys. dmg. taken -2%','Pet: "Store TP"+7','Phalanx +5','Mag. Acc.+20 "Mag.Atk.Bns."+20',}},
 	hands="Taeon Gloves",
-	legs="Chironic Hose",
+	legs="Sworn Brais",
 	--legs="Taeon Tights",
-	feet="Chironic Slippers",
+	feet="Sworn Sabatons",
 	--feet="Taeon Boots",
 	})
 	
@@ -452,14 +452,14 @@ function get_sets()
 	neck="Combatant's Torque",
 	left_ear="Alabaster Earring",
 	right_ear="Lethargy Earring +2",
-	body="Malignance Tabard",
+	body="Sworn Platemail",
 	hands="Malignance Gloves",
 	left_ring={name="Chirich Ring +1", bag="wardrobe2"},
 	right_ring={name="Chirich Ring +1", bag="wardrobe5"},
 	back={ name="Sucellos's Cape", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Dual Wield"+10','Phys. dmg. taken-10%',}},
 	waist="Reiki Yotai",
 	legs="Sworn Brais",
-	feet="Nyame Sollerets",
+	feet="Sworn Sabatons",
 	}
 	
 	sets.TP['EnSpell'] = { --Enspell+52%-66% pending distance w/74% TA
@@ -504,9 +504,9 @@ sets.TP.zerodamage = set_combine(sets.TP['EnSpell'], {
 		--feet="Malignance Boots"
 	})
 	
-	sets.subjobnin = {right_ear="Eabani Earring",legs="Reiki Yotai"}
+	sets.subjobnin = {right_ear="Eabani Earring",waist="Reiki Yotai"}
 	sets.subjobdnc = set_combine(sets.subjobnin, {
-	--back={ name="Sucellos's Cape", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Dual Wield"+10','Phys. dmg. taken-10%',}},
+	back={ name="Sucellos's Cape", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Dual Wield"+10','Phys. dmg. taken-10%',}},
 	})
 
 	
@@ -527,10 +527,14 @@ sets.TP.zerodamage = set_combine(sets.TP['EnSpell'], {
 	}
 	
 	sets.ws["Imperator"] = set_combine(sets.ws.common, {
+	head="Vitiation Chapeau +4",
 	feet="Leth. Houseaux +3",
-	ear1="Domin. Earring +1",
+	ear1="Alabaster Earring",
+	ear2="Hoxne Earring",
 	ring1="Epaminondas's Ring",
 	back={ name="Sucellos's Cape",  augments={'DEX+20','Accuracy+20 Attack+20','DEX+10','Weapon skill damage +10%','Phys. dmg. taken-10%',}},
+	waist="Sailfi Belt +1",
+	feet="Lethargy Houseaux +3",
 	})
 	
 	sets.ws["Savage Blade"] = set_combine(sets.ws.common, {
@@ -657,8 +661,8 @@ sets.TP.zerodamage = set_combine(sets.TP['EnSpell'], {
 	ammo="Staunch Tathlum +1",
 	main="Sakpata's Sword",
 	head="Chironic Hat",
-	body="Chironic Doublet",
-	hands="Chironic Gloves", --augments={'Phys. dmg. taken -2%','Pet: "Store TP"+7','Phalanx +5','Mag. Acc.+20 "Mag.Atk.Bns."+20',}},
+	body="Sworn Brais",
+	hands=	{ name="Chironic Gloves",  augments={'Phalanx +5',}},
 	legs="Chironic Hose",
 	feet="Chironic Slippers",
 	neck="Null Loop",

@@ -122,12 +122,12 @@ function get_sets()
 	})
 	
 	sets.midcast.EnhancingDuration = set_combine(sets.midcast['Enhancing Magic'], {
-	head={ name="Telchine Cap", augments={'"Conserve MP"+3','Enh. Mag. eff. dur. +10',}},
-	body={ name="Telchine Chasuble", augments={'"Conserve MP"+3','Enh. Mag. eff. dur. +10',}},
-	hands={ name="Telchine Gloves", augments={'Pet: "Mag.Atk.Bns."+20','Pet: "Regen"+3','Enh. Mag. eff. dur. +10',}},
+	head="Telchine Cap", --augments={'"Conserve MP"+3','Enh. Mag. eff. dur. +10',}},
+	body="Telchine Chasuble", --augments={'"Conserve MP"+3','Enh. Mag. eff. dur. +10',}},
+	hands="Telchine Gloves", --augments={'Pet: "Mag.Atk.Bns."+20','Pet: "Regen"+3','Enh. Mag. eff. dur. +10',}},
 	waist="Embla Sash",
-	legs={ name="Telchine Braconi", augments={'Pet: Evasion+16','Pet: "Regen"+3','Enh. Mag. eff. dur. +10',}},
-	feet={ name="Telchine Pigaches", augments={'"Conserve MP"+3','Enh. Mag. eff. dur. +10',}}
+	legs="Telchine Braconi", --augments={'Pet: Evasion+16','Pet: "Regen"+3','Enh. Mag. eff. dur. +10',}},
+	feet="Telchine Pigaches", --augments={'"Conserve MP"+3','Enh. Mag. eff. dur. +10',}}
 	})
 	
 	sets.midcast.enfeeble = set_combine(sets.midcast.conservemp, {
@@ -157,18 +157,18 @@ function get_sets()
 	sub="Ammurapi Shield",
 	range="Ullr",
 	head=empty,
-	neck="Duelist's Torque +2",
+
 	left_ear="Malignance Earring",
 	right_ear="Snotra Earring",
 	body="Crepuscular Cloak",
 	--hands="Regal Cuffs",
-	hands="Lethargy Gantherots +3",
+
 	left_ring="Stikini Ring +1",
 	right_ring="Metamorph Ring +1",
 	back="Aurist's Cape +1",
 	waist="Acuity Belt +1",
 	legs="Chironic Hose",
-	feet="Vitiation Boots +3",
+
 	}
 	
 	sets.nuke.index = {'Free','MB'}
