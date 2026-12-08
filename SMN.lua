@@ -352,7 +352,7 @@ function init_gear_sets()
     sets.idle = {main="Nirvana",
 	sub="Khonsu",
 	ammo="Epitaph",
-	head="Beckoner's Horn +1",
+	head="Null Masque",
 	neck="Loricate Torque +1",
 	ear1="C. Palug Earring",
 	ear2="Tuisto Earring",

@@ -302,7 +302,7 @@ function get_sets()
 	
 	sets.idle['DT'] = {
 	ammo="Crepuscular Pebble",
-	head="Nyame Helm",
+	head="Null Masque",
 	--neck="Etoile Gorget +2",
 	neck="Warder's charm +1",
 	left_ear="Sherida Earring",
@@ -320,7 +320,7 @@ function get_sets()
 	}
 	
 	sets.idle['Regen'] = {
-	head="Turms cap",
+	head="Null Masque",
 	neck="Bathy choker +1",
 	left_ear="Sherida Earring",
     right_ear="Infused Earring",
@@ -333,7 +333,7 @@ function get_sets()
 	}
 	
 	sets.idle['Regain'] = set_combine(sets.idle['DT'],{
-	head="Turms cap",
+	--head="Turms cap +1",
 	body="Gleti's Cuirass",
 	hands="Gleti's Gauntlets",
 	legs="Gleti's Breeches",
@@ -400,10 +400,11 @@ function get_sets()
 	
 	------Weaponskills------
 	sets.ws.common = {
+	ammo="Coiste Bodhar",
 	--head="Nyame Helm",
 	head="Maculele Tiara +3",
 	neck="Etoile Gorget +2",
-	left_ear="Odr Earring",
+	left_ear="Hoxne Earring",
 	right_ear="Maculele earring +2",
 	body="Nyame mail",
 	--hands="Maxixi Bangles +3",
@@ -418,7 +419,6 @@ function get_sets()
 	}
 	
 	sets.ws["Evisceration"] = set_combine(sets.ws.common, {
-	ammo="Charis Feather",
 	--head={ name="Adhemar Bonnet +1", augments={'STR+12','DEX+12','Attack+20',}},
 	neck="Fotia gorget",
 	left_ear="Odr Earring",
@@ -447,26 +447,17 @@ function get_sets()
 	
 	sets.ws["Rudra's Storm"] = set_combine(sets.ws.common, {
 	ammo="Crepuscular Pebble",
-	head="Maculele Tiara +3",
-	--neck="Loricate torque +1",
-	--hands="Maxixi Bangles +3",
-	left_ear="Odr Earring",
-	--right_ring="Ilabrat Ring",
+	--hands="Maxixi Bangles +4",
 	--left_ring="Moonlight Ring",
-	--right_ring="Regal Ring",
 	waist="Kentarch belt +1",
 	})
 	
 	sets.ws["Ruthless Stroke"] = set_combine(sets.ws.common, {
 	ammo="Crepuscular Pebble",
-	head="Maculele Tiara +3",
-	--neck="Loricate torque +1",
-	--hands="Maxixi Bangles +3",
-	left_ear="Sherida earring",
-	--left_ear="Odr Earring",
-	--right_ring="Ilabrat Ring",
+	--hands="Maxixi Bangles +4",
 	--left_ring="Moonlight Ring",
-	--right_ring="Regal Ring",
+	left_ring="Epaminonda's Ring",
+	--back="Alabaster Mantle",
 	waist="Kentarch belt +1",
 	})
 	

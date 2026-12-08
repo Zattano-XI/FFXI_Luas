@@ -286,7 +286,7 @@ function get_sets()
 	}
 	
 	sets.idle['DT'] = {
-	head="Nyame Helm",
+	head="Null Masque",
 	body="Nyame Mail",
 	hands="Nyame Gauntlets",
 	back="Solemnity Cape",
@@ -396,7 +396,7 @@ function get_sets()
 	main="Marin Staff +1",
 	sub="Enki Strap",
     ammo="Dunna",
-    head="Null Masuqe",
+    head="Null Masque",
 	ear1="Alabaster Earring",
 	ear2=empty,
     body="Adamantite Armor",

@@ -40,7 +40,7 @@ function get_sets()
 	neck="Magoraga Beads",
 	})
 	
-	sets.movement = {legs="Carmine Cuisses +1"}
+	sets.movement = {head="Null Masque",legs="Carmine Cuisses +1"}
 	
 	bullet.shooty = {ammo="Chrono Bullet"}
 	bullet.MA = {ammo="Living Bullet"}

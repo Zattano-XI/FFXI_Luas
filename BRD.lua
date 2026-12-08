@@ -451,7 +451,7 @@ function init_gear_sets()
 		}
 	
 	sets.midcast['Dia'] = set_combine(sets.midcast['Enfeebling Magic'], {
-	head="Volte Beret",
+	head="Volte Cap",
 	body="Volte Jupon",
 	Waist="Chaac Belt",
 	})
@@ -539,7 +539,7 @@ function init_gear_sets()
 	--main="Daybreak",
     --sub="Genmei Shield",
 	range="Loughnashade",
-	head="Null Masuqe", --3regen/1Refresh/2regain/10DT
+	head="Null Masque", --3regen/1Refresh/2regain/10DT
     body="Adamantite Armor",
 	--body="Annoint. Kalasiris", --Reraise
     hands="Fili Manchettes +3", --11 DT
@@ -619,16 +619,16 @@ function init_gear_sets()
     head={ name="Bunzi's Hat", augments={'Path: A',}},
     body="Ashera Harness",
     hands={ name="Bunzi's Gloves", augments={'Path: A',}},
-	legs={ name="Nyame Flanchard", augments={'Path: B',}},
+	legs="Revelation Brais",
     --legs={ name="Zoar Subligar +1", augments={'Path: A',}},
     feet={ name="Nyame Sollerets", augments={'Path: B',}},
 	--feet="Volte Spats",
     --neck="Warder's Charm +1",
 	neck={ name="Bard's Charm +2", augments={'Path: A',}},
-    --waist="Reiki Yotai",
-	waist={ name="Sailfi Belt +1", augments={'Path: A',}},
+    waist="Reiki Yotai",
+	--waist={ name="Sailfi Belt +1", augments={'Path: A',}},
 	--left_ear="Digni. Earring",
-	left_ear="Crep. Earring",
+	left_ear="Alabaster Earring",
 	--left_ear="Dedition Earring",
 	--left_ear="Suppanomimi",
     --right_ear="Eabani Earring",
@@ -656,16 +656,16 @@ function init_gear_sets()
     head={ name="Bunzi's Hat", augments={'Path: A',}},
     body="Ashera Harness",
     hands={ name="Bunzi's Gloves", augments={'Path: A',}},
-	legs={ name="Nyame Flanchard", augments={'Path: B',}},
+	legs="Revelation Brais",
     --legs={ name="Zoar Subligar +1", augments={'Path: A',}},
     feet={ name="Nyame Sollerets", augments={'Path: B',}},
 	--feet="Volte Spats",
     --neck="Warder's Charm +1",
 	neck={ name="Bard's Charm +2", augments={'Path: A',}},
-    --waist="Reiki Yotai",
-	waist={ name="Sailfi Belt +1", augments={'Path: A',}},
+    waist="Reiki Yotai",
+	--waist={ name="Sailfi Belt +1", augments={'Path: A',}},
 	--left_ear="Digni. Earring",
-	left_ear="Crep. Earring",
+	left_ear="Alabaster Earring",
 	--left_ear="Dedition Earring",
 	--left_ear="Suppanomimi",
     --right_ear="Eabani Earring",

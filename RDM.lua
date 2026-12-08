@@ -514,8 +514,8 @@ sets.TP.zerodamage = set_combine(sets.TP['EnSpell'], {
 	ammo="Coiste Bodhar",
 	head="Nyame Helm",
 	neck="Rep. Plat. Medal",
-	left_ear="Hoxne Earring",
-	right_ear="Lethargy Earring +2",
+	left_ear="Alabaster Earring",
+	right_ear="Hoxne Earring",
 	body="Nyame Mail",
 	hands="Nyame Gauntlets",
 	left_ring="Sroda Ring",
@@ -528,14 +528,13 @@ sets.TP.zerodamage = set_combine(sets.TP['EnSpell'], {
 	
 	sets.ws["Imperator"] = set_combine(sets.ws.common, {
 	head="Vitiation Chapeau +4",
-	feet="Leth. Houseaux +3",
-	ear1="Alabaster Earring",
-	ear2="Hoxne Earring",
-	ring1="Epaminondas's Ring",
+	left_ring="Epaminondas's Ring",
+	--back="Alabaster Mantle",
 	back={ name="Sucellos's Cape",  augments={'DEX+20','Accuracy+20 Attack+20','DEX+10','Weapon skill damage +10%','Phys. dmg. taken-10%',}},
 	waist="Sailfi Belt +1",
-	feet="Lethargy Houseaux +3",
+	feet="Leth. Houseaux +3",
 	})
+	
 	
 	sets.ws["Savage Blade"] = set_combine(sets.ws.common, {
 	ammo="Crepuscular Pebble",
@@ -589,20 +588,16 @@ sets.TP.zerodamage = set_combine(sets.TP['EnSpell'], {
 	
 	sets.ws["Ruthless Stroke"] = set_combine(sets.ws.common, {
 	ammo="Coiste Bodhar",
+	ear2="Hoxne Earring",
 	left_ring="Ilabrat Ring",
+	--back="Alabaster Mantle",
 	back={ name="Sucellos's Cape",  augments={'DEX+20','Accuracy+20 Attack+20','DEX+10','Weapon skill damage +10%','Phys. dmg. taken-10%',}},
+	feet="Leth. Houseaux +3",
 	})
 	
 	sets.ws["Black Halo"] = set_combine(sets.ws.common, {
-	ammo="Crepuscular Pebble",
-	head="Nyame Helm",
-	neck="Duelist's Torque +2",
-	right_ear="Lethargy Earring +2",
-	body="Nyame Mail",
-	hands="Nyame Gauntlets",
-	left_ring="Sroda Ring",
-	waist="Kentarch Belt +1", --Sailfi if Acc capped
-	legs="Nyame Flanchard",
+	left_ring="Epaminondas's Ring",
+    waist="Sailfi Belt +1",
 	feet="Lethargy Houseaux +3"
 	})
 
@@ -788,14 +783,14 @@ function precast(spell)
 				if (player.tp >= 1000 and player.tp < 1750) then
 					equip({left_ear="Moonshade Earring",})
 				else
-					equip({left_ear="Hoxne Earring"})
+					equip({left_ear="Alabaster Earring"})
 				end
 			elseif (player.tp >= 1000 and player.tp < 2750) then
 				equip({left_ear="Moonshade Earring"})  
 			elseif player.tp < 3000 then
-				equip({left_ear="Hoxne Earring"})
+				equip({left_ear="Alabaster Earring"})
 			else
-				equip({left_ear="Hoxne Earring"})
+				equip({left_ear="Alabaster Earring"})
 			end
 		end
 	end

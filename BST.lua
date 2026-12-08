@@ -400,7 +400,7 @@ function init_gear_sets()
 			--main=" ",
 			--sub=" ",
 		ammo="Staunch Tathlum +1",
-		head={ name="Nyame Helm", augments={'Path: B',}},
+		head="Null Masque",
 		body={ name="Gleti's Cuirass", augments={'Path: A',}},
 		hands={ name="Nyame Gauntlets", augments={'Path: B',}},
 		legs="Gleti's Breeches",

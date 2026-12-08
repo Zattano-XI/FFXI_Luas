@@ -666,7 +666,7 @@ function init_gear_sets()
 		sub="Genmei Shield",
         ammo="Homiliary",
 		--head="Acad. Mortar. +3",
-		head="Nyame Helm",
+		head="Null Masque",
 		--body="Arbatel gown +3",
 		body="Agwu's Robe",
 		hands="Chironic Gloves",
@@ -685,7 +685,6 @@ function init_gear_sets()
     sets.idle.refresh = set_combine(sets.idle, {
         main="Daybreak",
         sub="Genmei Shield", --10/0
-		head="Befouled crown",
 		neck="Sibyl scarf",
 		left_ring={name="Stikini Ring +1", bag="wardrobe2"},
 		right_ring={name="Stikini Ring +1", bag="wardrobe5"},

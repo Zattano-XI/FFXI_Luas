@@ -137,7 +137,7 @@ function get_sets()
 	
 	sets.idle = set_combine(sets.TP['Standard'], {
     ammo="Staunch tathlum +1",
-    head="Sakpata's Helm",
+    head="Null Masque",
     body="Sakpata Plate",
     hands="Sakpata's Gauntlets",
     feet="Sakpata's leggings",

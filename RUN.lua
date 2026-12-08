@@ -693,7 +693,7 @@ function init_gear_sets()
 
     sets.idle = {
 		ammo="Staunch Tathlum +1",
-		head="Nyame helm",
+		head="Null Masque",
 		neck="Unmoving Collar +1",
 		--neck={ name="Futhark Torque +2", augments={'Path: A',}},
 		body="Erilaz Surcoat +3",
@@ -710,9 +710,8 @@ function init_gear_sets()
 	}
 
     sets.idle.DT = {--31dt, 21(50)ptd, 33mdt(caps with shellV), 3027 HP
-		
         ammo="Staunch Tathlum +1",--2DT
-		head="Nyame Helm",
+		head="Null Masque",
         --neck={ name="Futhark Torque +2", augments={'Path: A',}},--6DT
 		neck="Unmoving Collar +1",
 		left_ear={name="Alabaster Earring", priority=15},--2MDT

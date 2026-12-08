@@ -621,7 +621,7 @@ function init_gear_sets()
 
     -- Idle sets
     sets.idle = {
-    head="Nyame Helm",
+    head="Null Masque",
     body="Adamantite Armor",
     hands="Amini Glove. +3",
     Legs="Carmine Cuisses +1",
@@ -636,7 +636,6 @@ function init_gear_sets()
         }
 
     sets.idle.DT = set_combine(sets.idle, {
-    head="Nyame Helm",
     body="Adamantite Armor",
     hands="Amini Glove. +3",
     legs="Amini Bragues +3",

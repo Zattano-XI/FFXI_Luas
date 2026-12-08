@@ -173,12 +173,14 @@ function get_sets()
 	idle_ind = 1 --Refresh set is the Default
 	
 	sets.idle['Refresh'] = set_combine(sets.TP['DT'], {
+	head="Null Masque",
 	body="Hashishin Mintan +3",
 	left_ring="Warp Ring",
 	legs="Carmine Cuisses +1",
 	})
 	
 	sets.idle['DT'] = set_combine(sets.TP['DT'], {
+	head="Null Masque",
 	neck="Null Loop",
 	body="Hashishin Mintan +3",
 	left_ring="Shadow Ring",
@@ -229,10 +231,10 @@ function get_sets()
 		--legs="Hashishin Tayt +3",
 		--feet="Hashishin Basmak +3",
 		head="Malignance Chappeau",
-		body="Malignance Tabard",
+		body="Sworn Platemail",
 		hands="Malignance Gloves",
-		legs="Malignance Tights",
-		feet="Malignance Boots",
+		legs="Sworm Brais",
+		feet="Sworn Sabatons",
 		neck="Mirage Stole +2",
 		waist="Null Belt",
 		left_ear="Dignitary's Earring",
@@ -259,9 +261,11 @@ function get_sets()
 ---------------------------------------------------------------------------------------------------------------
 	
 	sets.ws.common = {
+	ammo="Coiste Bodhar",
 	head="Hashishin Kavuk +3",
 	neck="Fotia Gorget",
-	ear2="Hashi. Earring +2",
+	ear1="Alabaster Earring",
+	ear2="Hoxne Earring",
 	body="Nyame Mail",
 	hands="Nyame Gauntlets",
 	left_ring="Beithir Ring",
@@ -297,9 +301,10 @@ function get_sets()
     })
 	
 	sets.ws['Imperator'] = set_combine(sets.ws['Savage Blade'], {
-		waist="Kentarch Belt +1",
-		ear1="Domin. Earring +1",
+		waist="Sailfi Belt +1",
+		neck="Mirage Stole +2",
 		ring1="Epaminondas's Ring",
+		--back="Alabaster Mantle",
 		back="Rosmerta's Cape",
     })
 	

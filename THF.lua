@@ -37,11 +37,11 @@ function get_sets()
 	head="Gleti's Mask",
 	neck="Bathy Choker +1",
 	left_ear="Infused Earring",
-	--body="Turms Harness",
+	--body="Turms Harness +1",
 	hands="Turms Mittens +1",
 	left_ring={name="Chirich Ring +1", bag="wardrobe2"},
 	right_ring={name="Chirich Ring +1", bag="wardrobe5"},
-	--legs="Turms Subligar",
+	--legs="Turms Subligar +1",
 	feet="Turms Leggings +1",
 	}
 	
@@ -66,9 +66,10 @@ function get_sets()
 	TP_ind = 1 -- DT set is the Default
 	
 	sets.TP['Standard'] = {
+	ammo="Coiste Bodhar",
 	head="Skulker's Bonnet +3",
-	neck="Anu Torque",
-	--neck="Assassin's Gorget +2",
+	--neck="Anu Torque",
+	neck="Assassin's Gorget +2",
 	left_ear="Sherida Earring",
 	right_ear="Skulker's Earring +1",
 	body="Pillager's Vest +3",
@@ -92,7 +93,7 @@ function get_sets()
 	sets.TP['Hybrid'] = set_combine(sets.TP['Standard'], { --30%
 	hands="Malignance Gloves",
 	left_ring="Moonlight Ring",
-	legs="Malignance Tights",
+	legs="Gleti's Breeches",
 	})
 	
 	sets.TP['DT'] = set_combine(sets.TP['Standard'], { --48%
@@ -102,7 +103,7 @@ function get_sets()
 	left_ring="Moonlight Ring",
 	right_ring="Murky Ring",
     back={ name="Toutatis's Cape", augments={'DEX+20','Accuracy+20 Attack+20','Accuracy+10','"Store TP"+10','Phys. dmg. taken-10%',}}, 
-	legs="Malignance Tights",
+	legs="Gleti's Breeches",
 	})
 	
 	sets.TP['Parry'] = set_combine(sets.TP['DT'], { --48%
@@ -129,10 +130,15 @@ function get_sets()
 	
 	sets.melee = sets.TP['Standard']
 	
-	sets.idle = {left_ring="Warp Ring",feet="Pillager's Poulaines +4"}
+	sets.idle = {
+	ammo="Staunch Tathlum +1", 
+	head="Null Masque",
+	neck="Warder's Charm +1",
+	back="Null Shawl",
+	waist="Null Belt",
+	feet="Pillager's Poulaines +4"}
 	
 	sets.refresh = set_combine(sets.idle, {
-	head="Null Masque",
 	left_ring="Stikini Ring +1",
 	})
 	
@@ -163,8 +169,8 @@ function get_sets()
 	sets.ws.common = {ammo="Coiste Bodhar",
     head="Nyame Helm",
 	neck="Assassin's Gorget +2", 
-	ear1="Sherida Earring",
-	ear2="Skulker's Earring +1",
+	ear1="Alabaster Earring",
+	ear2="Hoxne Earring",
     body="Nyame Mail",
 	hands="Nyame Gauntlets",
 	left_ring="Regal Ring",
@@ -201,6 +207,7 @@ function get_sets()
 	
 	sets.ws["Rudra's Storm"] = set_combine(sets.ws.common, {
 	body="Skulker's Vest +3", 
+	legs="Plunderer's Culottes +4",
 	})
 	
 	sets.ws["Rudra's Storm"].Capped = set_combine(sets.ws["Rudra's Storm"], {
@@ -222,6 +229,7 @@ function get_sets()
 	sets.ws["Ruthless Stroke"] = set_combine(sets.ws.common, {ammo="Coiste Bodhar",	
 	body="Skulker's Vest +3", 
 	legs="Nyame Flanchard",
+	waist="Sailfi Belt +1",
 	})
 	
 	sets.ws["Ruthless Stroke"].Capped = set_combine(sets.ws["Ruthless Stroke"], {
@@ -270,7 +278,7 @@ function get_sets()
 	left_ring="Moonlight Ring", --5
 	right_ring="Gelatinous Ring +1",
 	waist="Sailfi Belt +1",
-	legs="Turms Subligar",
+	--legs="Turms Subligar +1",
 	feet="Turms Leggings +1"
 	}
 	
@@ -289,8 +297,8 @@ function get_sets()
     sets.ja['Flee'] = {feet="Pillager's Poulaines +4"}
     sets.ja['Conspirator'] = {body="Skulker's Vest +3"}
 	sets.ja['Hide'] = {body="Pillager's Vest +3"}
-	sets.ja['Steal'] = set_combine(sets.THwhore, {ammo="Barathrum",head="Pluderer's Bonnet +3",neck="Pentalagus Charm",hands="Thief's Kote",feet="Pillager's Poulaines +4"}) --legs="Assassin's Culottes"
-	sets.ja['Mug'] = set_combine(sets.THwhore, {head="Assassin's Bonnet"})
+	sets.ja['Steal'] = set_combine(sets.THwhore, {ammo="Barathrum",head="Plunderer's Bonnet +3",neck="Pentalagus Charm",hands="Thief's Kote",feet="Pillager's Poulaines +4"}) --legs="Assassin's Culottes"
+	sets.ja['Mug'] = set_combine(sets.THwhore, {head="Plunderer's Bonnet +3"})
 	sets.ja['Flee'] = {feet="Pillager's Poulaines +4"}
 	sets.ja['Despoil'] = set_combine(sets.THwhore, {ammo="Barathrum",legs="Skulker's Culottes +3",feet="Skulker's Poulaines +3",})
 	sets.ja['Feint'] = {legs="Plunderer's Culottes +3"}
@@ -300,7 +308,7 @@ function get_sets()
         body="Gleti's Cuirass",
 		left_ring="Asklepian Ring",
         legs="Pillager's Culottes +3", 
-		feet="Rawhide Boots"
+		--feet="Rawhide Boots"
 	}
 	
 	sets.ja['Sneak Attack'] = {ammo="Cath Palug Stone",
@@ -386,41 +394,6 @@ function get_sets()
 	feet="Nyame Sollerets",
 	}
 	
-	sets.alchemy = {
-	main="Caduceus",
-	sub="Br. Escutcheon",
-	head="Protective Specs.",
-	neck="Alchemist's Torque",
-	body="Alchemist's Smock",
-	hands="Smithy's Mitts",
-	left_ring="Orvail ring +1", --+1
-	right_ring="Confectioner's Ring",
-	waist="Alchemist's Belt",
-	}	
-		
-	sets.bonecraft = {
-	--main="Caduceus",
-	--sub="Br. Escutcheon",
-	head="Protective Specs.",
-	neck="boneworker's Torque",
-	body="Boneworker's Smock",
-	left_ring="Orvail Ring +1",
-	right_ring="Patissiere's Ring",
-	--right_ring="Confectioner's Ring",
-	waist="Boneworker's Belt",
-	}
-	
-	sets.blacksmith = {
-	main="Caduceus",
-	--sub="Smythe's Escutcheon",
-	--head="Protective Specs.",
-	neck="Smithy's Torque",
-	body="blackmith's Apron",
-	hands="Smithy's Mitts",
-	left_ring="Orvail Ring +1",
-	right_ring="Confectioner's Ring",
-	waist="Blacksmith Belt",
-	}
 end
 
 function check_height() 

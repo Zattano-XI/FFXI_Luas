@@ -557,7 +557,7 @@ function init_gear_sets()
     -- Idle sets
     sets.idle = {
         ammo="Seki Shuriken",
-        head="Malignance Chapeau",
+        head="Null Masque",
         body="Mpaca's Doublet",
 		--body="Hiza. Haramaki +2",
         hands="Malignance Gloves",
@@ -573,7 +573,6 @@ function init_gear_sets()
         }
 
     sets.idle.DT = set_combine(sets.idle, {
-        head="Malignance Chapeau", --6/6
         body="Malignance Tabard", --9/9
         hands="Malignance Gloves", --5/5
         legs="Malignance Tights", --7/7

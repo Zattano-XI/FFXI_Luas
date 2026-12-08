@@ -147,6 +147,7 @@ function get_sets()
 	})
 	
 	sets.idle = set_combine(sets.TP['Standard'], {
+	head="Null Masque",
 	left_ring="Warp Ring",
 	feet="Danzo Sune-ate"
 	})

@@ -181,7 +181,7 @@ function init_gear_sets()
     -- Idle sets
 
     sets.idle = {	--Divinator
-        head="Nyame Helm", --Pitre
+        head="Null Masque", --Pitre
 		neck="Loricate Torque +1",
 		ear1="Alabaster Earring",
 		ear2="Enmerkar Earring",

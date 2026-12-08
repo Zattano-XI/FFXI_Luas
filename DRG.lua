@@ -256,7 +256,7 @@ function init_gear_sets()
     ammo="Coiste Bodhar",
     head="Flamma Zucchetto +2",
     --body="vishap mail +4",
-	body="Pteroslaver Mail +3",
+	body="Pteroslaver Mail +4",
 	hands="Vishap Finger Gauntlets +4",
     --legs={ name="Valorous Hose", augments={'Accuracy+24 Attack+24','"Dbl.Atk."+5',}},
 	--legs="pteroslaver brais +4",
@@ -296,12 +296,9 @@ function init_gear_sets()
 		hands="Pel. Vambraces +3",
 		feet="Pteroslaver Greaves +3",
     })
-	sets.precast.JA['Call Wyvern'] = {body="Pteroslaver Mail +3"}
-	sets.precast.JA['Deep Breathing'] = {--head="Wyrm Armet +1" or Petroslaver Armet +1
-    }
-    sets.precast.JA['Spirit Surge'] = { --body="Wyrm Mail +2"
-        body="Pteroslaver Mail +3"
-    }
+	sets.precast.JA['Call Wyvern'] = {head="Clemency Somen", neck="Dragoon's Collar +2",ear2="Peltast's Earring +1", body="Pteroslaver Mail +4", legs="Vishap Brais +4", feet="Clemency Sune-Ate"}
+	sets.precast.JA['Deep Breathing'] = {}--Ptero Helm
+    sets.precast.JA['Spirit Surge'] = {body="Pteroslaver Mail +4"}
 	
 	sets.precast.JA['Provoke']={
 		ammo="Staunch Tathlum +1",
@@ -441,7 +438,7 @@ function init_gear_sets()
 		feet="carmine greaves +1",
 		neck="Orunmila's Torque",
 		waist="Flume Belt +1",
-		left_ear="Ethereal Earring",
+		left_ear="Loquac. Earring",
 		right_ear="Etiolation Earring",
 		--left_ring="Lebeche Ring",
 		left_ring="Prolix Ring",
@@ -460,7 +457,7 @@ function init_gear_sets()
 		feet={ name="Nyame Sollerets", augments={'Path: B',}},
 		neck="Orunmila's Torque",
 		waist="Flume Belt +1",
-		left_ear="Ethereal Earring",
+		left_ear="Loquac. Earring",
 		right_ear="Etiolation Earring",
 		left_ring="Prolix Ring",
 		right_ring="Rahab Ring",
@@ -642,7 +639,7 @@ function init_gear_sets()
         ear1="Crepuscular Earring",
 		ear2="Dignitary's Earring",
 		back=Brigantia.GS,
-		ring1="Flamma Ring",
+		ring1="Murky Ring",
 		ring2="Crepuscular Ring",
         --waist="fotia belt",
 		waist="Null Belt",
@@ -713,7 +710,7 @@ function init_gear_sets()
 		ammo="Coiste Bodhar",
 		--head="Blistering Sallet +1",
 		head="Gleti's Mask",
-		--body="Pteroslaver Mail +3",
+		--body="Pteroslaver Mail +4",
 		--body="Hjarrandi Breastplate",
 		body="Gleti's Cuirass",
 		hands="Gleti's Gauntlets",
@@ -741,7 +738,7 @@ function init_gear_sets()
         --head="Stinger Helm +1",
 		--head="Blistering Sallet +1",
 		head="Gleti's Mask",
-		--body="Pteroslaver Mail +3",
+		--body="Pteroslaver Mail +4",
 		--body="Hjarrandi Breastplate",
 		--hands="Flamma Manopolas +2",
 		ring1="Regal Ring",
@@ -824,9 +821,9 @@ function init_gear_sets()
 	-- Idle sets
 	sets.idle = {
 		ammo="Staunch Tathlum +1",
-		--head="Gleti's Mask",
+		--head="Null Masque",
 		head="Clemency Somen",
-		body="vishap mail +4",
+		body="Vishap mail +4",
 		--hands="Sulev. Gauntlets +2",
 		hands="Gleti's Gauntlets",
 		legs="Carmine Cuisses +1",
